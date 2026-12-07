@@ -1,316 +1,279 @@
 window.NEWS = {
-  "updated": "2026-12-06T12:44:43+09:00",
+  "updated": "2026-12-07T13:06:28+09:00",
   "domestic": [
     {
-      "title": "[흔들리는 일상 안전망] ② 무방비로 뚫린 학교…땜질처방 그만",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHUmZOMUJfSEFmY3VuanhuMjdQSWl4Yk1IbUpZRldjOHcwaWhIZ3VJaVZ3M21kVWZNNERwbTNnLWZMWkNqNlp1d0ltNE1UQTM4bEpib1VvdXVHQUHSAWBBVV95cUxOeWRaR2hhYWFzYU9kNkVxN3IySU42TzZlSnpJWlY2cThCQjBBcmRwMTZ5eUI3WVpYM3BmNTdzOWtQMlJFcTBKbFZncUNzd2VPN0RSS29kRFk3aEdLLWprRm4?oc=5",
-      "summary": "세종시 중학교에 침입해 교직원 2명에게 흉기를 휘둘러 이 중 1명을 숨지게 한 김건학(35)이 사전에 해당 중학교 주변을 3차례 답사했고, 인터넷에서 검색한 학교 건물 배치도까지 휴대전화에 저장해 놓은 것으로 드러났다.",
-      "image": "https://www.chosun.com/resizer/v2/4IBQNYXVN5AYXOXCEIG67OYAHQ.png?auth=d63b7aefff5fc2371bf8534062896aa458e13290b9a06de2d2d02918994d3b9e&smart=true&width=405&height=374",
-      "date": "2026-12-05T22:00:11+00:00",
-      "source": "연합뉴스",
+      "title": "서울중앙지법 오늘 잇따라 판사회의··· ‘조희대 탄핵’ 관련 입장 논의",
+      "link": "https://www.khan.co.kr/article/202612070845001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "서울중앙지법이 있는 서울 서초구 서울법원종합청사의 모습. 경향신문 자료사진서울중앙지법 단독·부장판사들이 7일 각각 모여 여당의 조희대 대법원장 탄핵 추진과 관련해 논의한다.연합뉴스 보도에 따르면 서울중앙지법 소속 단독판사들은 이날 오후 1시 청사 동관 4층 중회의실에서 단독판사회의를 연다. 오후 4시에는 청사 본관 청심홀에서 부장판사회의가 열린다. 각 회의···",
+      "image": "https://img.khan.co.kr/news/2026/12/07/news-p.v1.20261207.96ac9346cc96467e9f17dd4b2d4bbd7c_P1.jpeg",
+      "date": "2026-12-06T23:45:00+00:00",
+      "source": "경향신문",
       "related": [
         {
-          "title": "김건학, 세종시 중학교 범행 전 3차례 답사… \"숨진 직원이 쳐다봐 기분 나빴다\" 진술",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTG16clFtU0g2dzFqNGlXM21Obi12dWhfcUMxSnFvU0YwZTBZcU82Ulk0SFUyMTdrNlU5MHRqbTlyaDY2NDFNUE9RVU1oOGgwMW9Qb3plenZDTWNqSl9IN3I3VDF2Vlk0eGFXcUlFUDRYelE0aWlzMUR1ZXZSYll3WUNZSVU3Zw?oc=5"
+          "title": "김민석 “대법원장 탄핵 추진이 법원 시련? 희대의 유체이탈 화법”",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tUkdrZzNvVUI3VkY5blotb2kzTzdGWGlwYUhfSU1PU1pWaXZJUkk1RnpoU3h3d2xkdVZCZkgwNnZwZUR4Y2N0VVhTaXNaeWRWRjRuNzJzZW9BTzA?oc=5"
         },
         {
-          "title": "'세종 중학교 흉기난동' 김건학, 범행 전 3차례 답사…'보복 살인'도 검색",
-          "source": "경기일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLREdicmdEdG02aF9Za1BTcUNZOGhkWTZkaFhNcnkwVnBYV1ZISkQ0eFBUSWFpZGQ4SllXZ0lVZGJQQ1lOTUpubC1qa21sbHF4TWtWZUZyQTBmVEE?oc=5"
-        },
-        {
-          "title": "김건학, 범행 전 3차례 답사하고 건물 배치까지 파악…진술도 시작",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1SnhMcGJud0Nyd1hJRVFuQ2t5QlBXTkNUQTI0OXg4bDlsaGJzZkRzMWdLZTVnNkp2T2RLSml5SVl4T2xvWEZTSlM3RGVNV0xreEZRaGprMGRlZGgwV0dxdXRRcVhwYzg?oc=5"
-        }
-      ],
-      "summary_source": "조선일보"
-    },
-    {
-      "title": "[속보] 반기 든 정청래 “민주당, 되는 게 없어…위헌·범법 정당 만든 게 누군가”",
-      "link": "https://www.hani.co.kr/arti/politics/politics_general/1290690.html",
-      "summary": "",
-      "image": "https://flexible.img.hani.co.kr/flexible/normal/1036/690/imgdb/original/2026/1206/20261206500753.webp",
-      "date": "2026-12-06T02:30:00+00:00",
-      "source": "한겨레",
-      "related": [
-        {
-          "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격",
-          "source": "MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLdIBeEFVX3lxTE1TS0pRZXlKVFk4LWYtbzF1T1FtbGVoeE1mNnk0d1pYaWxfalFVQXB3ZVZ5YjhlYVN3MU1NdUZyTjd6RzRkc3Z5YmRUN0x4cjhOaG5rd2lCRTc1MDVXTHRZa2Vidk1hNmVzSUQwVVR4YWkxcDkwcjZrRg?oc=5"
-        },
-        {
-          "title": "정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\"",
+          "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80X0Z3RVpMQm84Umo0emRCejcwdnhHSnh3Vzd1LUkzdzVoZldlS2ZDc2wxUkFvM1FHV1BPQnVXSFFPVXk5b1d2TkRNVmIxWF9JR2hhNVJhZWRqNGPSAWBBVV95cUxPRXdnbElLZW1CeC1aNjAyM0FFSFE4NUlYTEsxMkZKUFoxSVZ3U05FMDN4MGVuM0ZEaDBaeC1SNVhGcmVXU09udVFZWVpOVUFfMlF5NElUZmdsTWF5QmVYMXY?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mWGFma3FxMnAtNFhCanM1aEJkR3A1MWxJNm85QU9udVJtZndUNnlQZl9rX1BKR3RWcXRXSlB3cURia3ZEcHhBMTBWUWdNYU1sRXFGWVUtbFlaRDDSAWBBVV95cUxQM0dGZDUzSE5LYWZCNnBhcFZyN0FDOEI3NUdmc29pMWcwcl82QmtVOGNxNGVOajVzVG00N2lUYi1nZnZLSk5mVWlDUDNkT1NlT21VNzdDS2RRMTdkY0hDamI?oc=5"
         },
         {
-          "title": "정청래 “당대표 1인 정당이 아니라 당원중심 정당돼야…죄 뒤집어씌우는 데 반대”",
-          "source": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xVDRDVUdIOF9uYVlKRFMtWFpoZHJydU1HQlliZXVlanZsM2c5UGFHRFlSMWFuRXVjSDNQR3NGOERjbE82eFZnQ01GRHNHcXV4eTRJWGVheTN4QdIBX0FVX3lxTE96UVlVZTBaRnJ4OTdwSVVjWU9qY0Q3OTdiTy1HWFRvSUdlLVdyV0czX21UWk9ZcGktMmpIU05oU1BkclhXcS1uLXl3elFJRVlQVnRtZC1IRS1ZQ3Y1S04w?oc=5"
+          "title": "내란·헌법파괴 침묵했던 사법…누구를 위한 ‘독립’을 외치나",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GMWU0NnRJSGxGZnhCQVBNNC10TFhhT1N6QjFnc0c5Q2pHSDFpeUtzdF9Yay1tdHFfN3JJSEFBa2N1Q19kWTBNNmNGQWYxcmNFeFR0ZE8wMEJUd1Y2cDNYYkZiR3FJQ1l4LThlMzBfT01IZw?oc=5"
         }
       ]
     },
     {
-      "title": "크리스마스 트리 앞에서 아기들과 사진 찍는데 러시아 드론 공격",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ITWJUYmhJSTdSdEk5WjllVmNvT253OTVjVV9BQmRaYWdENlduSDRhVjlmOFMtTjZXcERGS01aM0d2ZURNMnVRb0stUlZiNzZWZzVuaHFKaWtkdDjSAWBBVV95cUxOMUJvQk9aYWs3cnZTZWJSVE8xTEdWVUd2a01MaGtPLU9zV3VmZXhERnN0VkY4VkF0YVFaTWZudi1jdEc2dkJBbmhqb0pSSkRQbFA4Z0poR1JpdUhkajVaNkE?oc=5",
-      "summary": "러시아군 드론이 우크라이나 남동부 자포리자 도심에 설치된 대형 크리스마스 트리 앞에서 기념사진을 찍던 시민들을 공격해 2세 미만 유아 2명을 포함한 5명이 부상을 입었다.영국 일간 가디언 등에 따르면, 5일(현지 시간) 자포리자 중심가 ‘예술가 광장’에서 20m 높이의 크리스마스 트리를 배경으로 우크라이나 국기를 들고 포즈를 취하던 주민들을 향해 러시아군 드론이 돌진해 폭발했다.현지 경찰은…",
-      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135148612.1.jpg",
-      "date": "2026-12-05T22:12:01+00:00",
-      "source": "연합뉴스",
+      "title": "한준호 “학벌로 평가하는 사회서 자유롭지 못했다”…학력 누락 사과",
+      "link": "https://www.hani.co.kr/arti/area/area_general/1290814.html",
+      "summary": "",
+      "image": "https://flexible.img.hani.co.kr/flexible/normal/1046/628/imgdb/child/2026/1207/53_17966070878572_20261207500962.webp",
+      "date": "2026-12-07T03:00:00+00:00",
+      "source": "한겨레",
       "related": [
         {
-          "title": "성탄 트리 앞까지 날아든 러 드론…아기 포함 5명 다쳐",
-          "source": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zcTduOEZBRzR5cmJEaEVKVUlvWEVtMC1wMExJb2NwRkd3S2VFeVNaUGFiLTdwNUhLSk1VQjRBdXJtT3o0ZnBvMndyeUxiQkxsMkZ4UzJseVpEOGZfTHp0RG1DcndtT1pNd1RuMVoybG8tT2fSAWZBVV95cUxNYy1lajdvY1U1R1FaWjd5U2kzQkltRUpwY09Vdng2RXlSbndOTGVGYVlhdjFUSjNQU3lhM1hud0ZXTzZKLWltU0xQTHlLbWdwSlo1VG52MWlXTTBaanJnUUh1bldDRFE?oc=5"
+          "title": "[단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종사 시험 서사도 세 가지 버전",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WQmF2VlplMTNkc0pCaGRyUDhfcEZ4TDQtQ002M2VQUURJNkFaNGhMODVod3diUWpJczI2YUpzYnhiT29GRXN2YlRlYTdrTWNsR291Tg?oc=5"
         },
         {
-          "title": "트리 앞 아기들과 사진 찍는데 '쾅'…충돌 뒤 폭발",
-          "source": "SBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00a2pYWWNNTnpaY2NjaFpjOVlWV2p1UFV4SDJkeWl2WExqOUhGLWhyVkp4YW5lNDRjdEtRS0VQaDlCcHlVWmswdTRqSnlJeEwwdm9mbVhVczJ6SmI5NHVvdm5kUTlnNUQwcGc?oc=5"
+          "title": "[속보] 조국혁신당, ‘한준호 의혹 유포 배후설’ 일축…“전혀 사실 아냐”",
+          "source": "경기일보",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vMmlNdTBWM1BSS19aQ242Qkl1d21YbHNwYTlLMFBacjB0RXJpNFEzQUM5WnlTV25sNm14NGhxMGhiZ2pHeG9GVXlreVctRWhSYldSQ0pOUnVnNzA?oc=5"
         },
         {
-          "title": "러, 키이우 심장부 연이틀 맹폭…“독일 대사관저도 피해”",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hNGMzZHVMQURxczRDblBVdG5VRW5QWEc4TFdtSHVVRmVUREJkVF9oNU1JS0lDMEptNERhbGFsYk1ERFZSOEk5T2RqQUVONDBjdzdaZG4yTE1uZkU?oc=5"
+          "title": "김민석, 한준호 향해 “잘못 사과하고, 의혹은 청문회서 소명해야”",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfd0ctb3ZQV3l2VmlGeU5wSG9QN1FKTVE4T05TMEl5WXRwZDZGelYwMjZLRXNSSkpvRk0zUnFkSkhVbWoxcEV0SG9qQURSdDBLQmJpOVk2VEJVNFotNlhHV1J5bjVWOXpWTXc?oc=5"
         }
-      ],
-      "summary_source": "동아일보"
+      ]
     },
     {
-      "title": "北노동신문 \"김정은 방중 계기 북중관계 새 전성기 맞아\"",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uZlE2b2Zyb3czR3ZvQ3pEazEyR2laMTBsWHZ5TUFhN2FjelVMNjlfTVBRZkRLVUdhNjFtZHdrLTZGS29sNDgzOGRwNzZZYnMwT3FVSi1CY0VTRDVQNzRVNUxhVElWQjdhS3NxTWFqZw?oc=5",
-      "summary": "북한 관영 매체가 김정은 북한 국무위원장의 최근 방중을 계기로 북·중 관계가 ‘새로운 전성기’에 접어들었다며 양국 간 전략적 협력을 한층 강화하겠다는 의지를 밝혔다.북한 노동당 기관지 노동신문은 6일 1면에 ‘사회주의를 핵으로 하는 조중친선은 영원불멸할 것이다’라는 제목의 사설을 싣고 지난 1~3일 이뤄진 김정은의 중국 방문 성과를 대대적으로 선전했다.신문은 이번 방중에 대해 “사회주의를…",
-      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135148443.1.jpg",
-      "date": "2026-12-06T00:42:00+00:00",
-      "source": "대전일보",
-      "related": [
-        {
-          "title": "북한 노동신문 “김정은 방중으로 북중관계 새로운 전략적 단계로”",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVjFpLTFpaDlqRWNYQ3VDQTQ0N2t2YmhLczBpbjBoX0R1QkVqakN1eEx6cUhHUHNmWWlaa1FPRlBTOU13YWJfWDhJSmxiZG5MV093aDRSWW5Iemc?oc=5"
-        },
-        {
-          "title": "비핵화 입 다문 중국, 무얼 계산하고 있나",
-          "source": "한겨레21",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84QmN5QjVkUml0VUpnYjIwUkRsZnJUQkxGQklEbzVLSkZlMDdnMEJNVWxFeGtSRDZVREFDOGh6QmlZRVZ6aXJYbS0xY2hnMUs3dXBERWRFcVgzUV9ydTIyRWV0VW00Z2RYVEE?oc=5"
-        },
-        {
-          "title": "北 \"김정은 방중 계기로 북중관계 새 전성기·전략적 단계\"",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UUmNXcVVGZEZWd0RNU29WVlRfcmtPbmNTeGRJdlN0QjAxOE1EUWJud09CYlRyNUtHcnQ4Vk5oQU0yektxLUVQejBDVkZidDVqV2VTdVl0VVhjNTdtV01PdmxydS1QZXlCclJwV9IBckFVX3lxTFBNamQ4RVFCdVhBSlZZeVhES0xGR180OFFPbDJMNGdnQ253TVdaZkpNM2ExdU5fMkNEMldnR19ZNXFpOU8zMF9xUVVpcjVKQndWWWdTLVoxV3pwSXhrS0FfdXlHSkRlaFhQVk9SMGNGaEpRZw?oc=5"
-        }
-      ],
-      "summary_source": "동아일보"
-    },
-    {
-      "title": "미군 기지 총기 난사 하산에 81년 만에 총살형 집행‥트럼프 \"정의 실현\"",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yN3pySHVua3hUYy1GTDJUdnlFWU5BOWhMSW1XTXVBRDFocjAwdS12TFVVSHNQZ1o0N2M0QWx4TmFQSHRiTGotVXZjUGYybDI2TXh0alo3TWJPdS1nU0RrS3p0bWdlcFgzWl80N1V3RXdub3pq0gF0QVVfeXFMUG4tdUhxZXBoVW1xeWF6azNWRGdPQWtadzc2Nkc3Y05vLXoxVmZKNlZHU2NRakZLRXBMNHFja3FkNmxOdzM2VFd0QkpSUkY0NndndUpvZVBnb3p2M05pdmFnYXhCX1FQcnpEZ2RxU0pHRDY0VFQ?oc=5",
-      "summary": "▲ 2009년 포트후드 기지 총기 난사범 니달 하산17년 전 미국 육군 기지에서 총기를 난사해 13명을 살해한 전직 군의관 니달 하산…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261206/202247437.jpg",
-      "date": "2026-12-06T02:07:42+00:00",
-      "source": "MBC 뉴스",
-      "related": [
-        {
-          "title": "총기 난사 테러범, 17년 뒤 같은 기지서 총살… 美 생존자들도 생중계엔 반대",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzZkdzUweDlEbUJUZi12SkRnSnhHa0FrVmIzdWNmSlNWOUduUFhUaWhMRDJScEFGa0Rrc0VzLUcxaDNDVmdwUHhlaUNmTjdPLVlra2VuTW5ya2xNYjk3NW5JQWVCR1BNNXdTS0VBN2YwVGRPeExNMVhIRGtxWWRMa2ktR0NocWs3cjNyeklvcWhpd2s3LWktNU81cF9xQQ?oc=5"
-        },
-        {
-          "title": "미군, ‘군기지 난사’ 니달 하산 총살형…2차대전 이후 81년만에 처음",
-          "source": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84OEVvakttaU9YY1d6N2VSX1NSaUNxM2dOam1heDM3dTZvempGWWNMWFF2SXZwNEtzaXcweGozdXpIcVJvak5OM0MtVTR0c0NpdTJWSV9GRms0WmlrTFd4LUktRUQtei13LThzeW4wTC1leEXSAWZBVV95cUxQN0trZzE1Ujh5enFJaHdRM2dKS0JydEhPMjhKbUpRY0lFOWN2SVhyNEg3U0x3N1hWU0hkamVSQ2gta2pLUmRYd3ZlNlJfa1lhdkhpZ3pQdUtDNjREZzBzTGR2NVJibXc?oc=5"
-        },
-        {
-          "title": "2차 세계대전 이후 처음…두건 씌워 14명이 총 쐈다",
-          "source": "SBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YZERiWjVpUHp0SXpUUGF5M3dRTVFkOWZGY1dfdmlmcm1CWG5EUlQtY25FU1NKY0V2aHdNclJsNzRqMEwwTXlOcXNrTVZ4aWhUeDdpNjJ1Q3J3dHZOT3RlMHBmTXVWajRsZEE?oc=5"
-        }
-      ],
-      "summary_source": "SBS 뉴스"
-    },
-    {
-      "title": "노동부, '이해욱 갑질' 내일부터 본격 감독...\"면담·설문조사\"",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zbnh2Q0NlaHJiU0ZoOGxWTmVlWXRQLXFBczhzRWF5a1FVdmw4OERBaVlvQkR4cUU3aEdXV2l3aWhwcHBtbEhjY0NjNzV1amZIRC1XSzV5MW9MdTVEa0E?oc=5",
-      "summary": "(서울=연합뉴스) 김채린 기자 = 직장에서 상급자일수록 자신이 속한 일터의 조직문화를 긍정적으로 평가하는 경향이 있는 것으로 나타났다.",
-      "image": "https://img.yna.co.kr/photo/cms/2020/10/22/54/PCM20201022000054990_P2.jpg",
-      "date": "2026-12-06T00:03:00+00:00",
+      "title": "[단독] 마약 투약하고 차량 3대 '연쇄 절도'...20대 남성 구속",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44RmxoazEwM04yRURRWWRyRjdlcmtmaDduTUNKQVZiZERkWGRJcXRBSFRzVTJKVDBYRGtmbDdEWExPeW14UlQwWjJyWUM5eFJCT0dSUGJaZF9Sa2FuWWFEVjBPbjZ0b0tyVGZtWGZoQQ?oc=5",
+      "summary": "(용인=연합뉴스) 김지원 기자 = 마약에 취한 상태로 화물차와 승합차 등 차량 3대를 잇달아 훔쳐 달아난 20대 중고차 딜러가 경찰에 구속됐다....",
+      "image": "https://img.yna.co.kr/photo/cms/2022/03/28/07/PCM20220328000107990_P2.jpg",
+      "date": "2026-12-07T01:03:00+00:00",
       "source": "YTN",
       "related": [
         {
-          "title": "\"직장 조직문화 100점 만점에 57점…25개 지표 중 18개 F등급\"",
+          "title": "마약에 취해 차량 3대 잇달아 훔친 20대 중고차 딜러 구속",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VMkpCVDFXcVhqdkRvczF1emNySXB3MU9DdzR3Rjk1RzhsZmxzTUZ2NF9mY29kbmM4Z3RQZWhHYUxtYW1tRGZTRmRoc3otMFJxemhxNTRmX2UtNDTSAWBBVV95cUxPT1JjMUpHeTJKRGpQX1hfQmpmY1V2VHcyOWpkTnI2RGxUSzdQVUMwdmhTSi1CUHRYZk5QQjRyMFJwZFZ3aTFhY2xVb2hsekdZR19ad0FuUE9ybTVHOVRxYTU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOX2UzdjI0aVhiVVRwdnhoRjd3YU80SjhMRVhSdUNZUDdvNlRnU0VkS2lKaEpHQm05NU5zSTUzc2pZREVwZTdaUHVtbDBHc2xidjFacUt6OEJjbFnSAWBBVV95cUxNZm5pN0JPbWwwbDY0a0ptY1VvLXpFcnFsZFhqemc5bldfdlRPOXlSM0FDdHdEQVhsaHJ0aGY1UzQ2OVhGUVdzc3J4aDRLdnpiRnRXS09ZbXdpdmxWbkY0a3Q?oc=5"
         },
         {
-          "title": "'회장 갑질 논란' DL이앤씨…이사회 이어 '2대주주' 국민연금 나설까",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNdTJmMXoxRWFDMlJ1SzNwckRlbzlSOUVMNEEwUXMtOWJNaVVwV29yYjJ6Y21qU1NrUUlfVzVHaGd5ZjBxVU5FbFFubDBiM1pqTDZVYjZoWC13ZGctdUxzUi1QcmRIeUhJT3fSAW9BVV95cUxNaHpkT1dlMzhfaVhseENwbVVSMEkyaVUtRUFMQ1VpWXc0ME1OUWxRV2tQZUlEOUtKX1ppU2MwRmtEczFNRXJWdV9mX1R6a2VBalZqa1drMjVzN0NIcExZZUtOX0lmbGN0ckVzaEtCdEE?oc=5"
+          "title": "[속보]마약에 취해 4시간 동안 차량 3대 '슬쩍'...20대 중고차 딜러 구속",
+          "source": "KBC광주방송",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WWnU2OXdsSzRwaFVPVHhzdnNaNHNWOUh2OUttYVpsUER5Zk9jUmUxQzlsaHZzc3JYYUVqMkwxQXhGS0ROX0hqdmJxRkVaUVA2UVVVYlB1LVFkRk9RUTBQY3Fn?oc=5"
         },
         {
-          "title": "직장 내 괴롭힘 신고 후 신원 노출 우려…가해자 처벌 기대도 낮아",
-          "source": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FMk9sdHpLUXBDMi0yTHZYcmJIdHB6cTlLQUNRUUlUVUVZMVN2M0MwZE9uZWxUcmRGUERCNmJpNjFEZ3Z6MHpuaF9PN0lJd3lvVy1BNA?oc=5"
+          "title": "마약 투약한 20대, 차량 3대 훔쳐 안산서 용인까지 : 사회",
+          "source": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9keGpPaHBzczNNODBDdVN5QzRBbDlxTklZTlJvclZsa1FNUEFvaHdQaWUyZEZEckp4WjlmdWkyQkxNdTVoelhNQWE2QQ?oc=5"
         }
       ],
       "summary_source": "연합뉴스"
     },
     {
-      "title": "활짝 웃은 주장 세징야…1부 승격 최성용 감독 “대구의 혼을 담은 선수”",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HbzdrVnI0cE1iQ0FfT2FaZnZLdnBBVklnS1RkMllkZWVpQ0dNck90Y3FBMjNtTVNVMk1MUy1TLUhfS2RHSHRZSGRnOWZ5Y2hZb3FFZ0k4MHFtYmh6WGhPT3F3?oc=5",
-      "summary": "프로축구 대구FC가 서울 이랜드 FC를 꺾고 K리그2 강등 한 시즌 만에 K리그1 승격에 성공했다.최성용 감독이 이끄는 대구는 5일 목동종합운동장에서 열린 서울 이랜드와의 하나은행 K리그2 2026 플레이오프(PO) 단판 원정 경기에서 2-0으로 이겼다.이로써 대구는 K리그2 챔피언 수원 삼성과 준우승팀 수원FC에 이어 세 번째로 K리그1 승격을 확정했다.지난 시즌 대구는 K리그1 최하위에…",
-      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148215.1.jpg",
-      "date": "2026-12-06T03:04:00+00:00",
-      "source": "한겨레",
+      "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\"",
+      "link": "https://www.khan.co.kr/article/202612070901001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "NHN클라우드 광주 국가 AI(인공지능) 데이터센터. NHN클라우드 제공엔비디아 GPU 취약점 통해 접근NHN클라우드 “고객사 불편 사과”NHN의 클라우드 자회사 NHN클라우드 데이터센터가 해킹을 당했다.NHN클라우드는 7일 홈페이지에 공지문을 올려 “클라우드 서비스에서 외부인의 비인가 접근 및 악성코드 설치에 따른 보안 침해사고가 발생한 사실이 확인됐다”···",
+      "image": "https://img.khan.co.kr/news/2026/12/07/news-p.v1.20261207.3912be17df504444baabe154e89e56ff_P1.jpg",
+      "date": "2026-12-06T23:05:06+00:00",
+      "source": "연합뉴스",
       "related": [
         {
-          "title": "수중전 혈투 끝 대구, 1년 만에 감격의 1부 복귀!",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45WWIzT2o2UVAtdWZUMmRzVVBJdkd5TXVXWWc1d3RNQXNsVlF2TE5udHRfREFmX1pTVzN0ZGpzYTJUN1ZYY0EtUVFrN1ZzLWhSZ21xQlo0dVo1SjQ?oc=5"
+          "title": "단독 NHN 클라우드 해킹 피해...\"전남광주 데이터센터 침입\"",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ic3V1X1FTUjlsem0wLWJJYUc1eWtqT1M2b3J5UkFrSW1HSzdkeGhwVHdsYkV2VFBOMlRCZ3hQcFpodmQ3dkxBUFhXTkJKWHlnZU8yNU1xRHVXQUpOYkE?oc=5"
         },
         {
-          "title": "이번엔 상탈 세리머니 성공한 고재현 \"사실 뭐 했는지 기억 안나...이해해준 서울E 팬들께 감사\"[현장 인터뷰]",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb2NFcE5KNDNGZHRmc2RtWnNtMjgxeHIwdUVfbDJUb044SGhST1poZVFUaXg5Q29ZalFIOF9UbjYwMkhhZVBjUmxWVWtxZUZvT1BVcnU4YXNCV2hMRFZ0ZndxMW93enRrWmhvZWVuam8yVkhpTjNmdUduS001NTlGQXNxVQ?oc=5"
+          "title": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
+          "source": "보안뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pZUE1d090ZnZCZE0xOWx4aU5GZVZXbVFvcXpQS01mbDdBVGFIazF6WE1DUm1NRXRyRXNOeGhzeEVlYmlxMnZfd1Fnc2ZoaVlQVmtIWlNiai1Rdk5VZTRwR09rZUgtUTA2c29B?oc=5"
         },
         {
-          "title": "대구, 강등 1년 만에 K리그1 승격…서울이랜드 2-0 완파",
+          "title": "LG, 사이버 침해 의심에 비상 대응 가동",
+          "source": "IT조선",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVW5YRS1yaWVzLS16Ql9VUEJPQ2ozd1pXemJuZ01PdEpCM3loSWhzaTYzMGRyQ2RRUTVHQVEzenRRY05WRzE1WDRIVGFHRFUzZGtxUHhNeFlRdnpzRjltQ19WZkNsczMtNHRHZS11NnnSAXRBVV95cUxNUktBWEVSMDR1a1gzX2hwajFtSGZDMmFqUWdEdVlFX015WnJLN3hHUE5kRXpKbHZ2S09iWWhXOE5kYjhlS3FDd2pPaF8yTnc2b200ajdfcENZVGxKM3JQVjF6ejExUkoycFNuVk9GTjUzY0pvNw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "안무 실수 뒤 홀로 연습한 리센느 원이…\"안 자도 돼\" 달려온 미나미 떠올리며 눈물",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SWW1xRjFxd0N6WVloRDF0WUYzQmljRFM5dkE2cVUtOF95eWx6a2lPSDRZaVlMeHJnUlJScDBrTkdEaFRuaFZiUVFrUTE5VENuUU9GQUlCTU5vdXA2cnNz?oc=5",
+      "summary": "리센느 원이가 안무 실수를 솔직하게 인정하면서 더 노력하겠다고 밝혔다.지난 6일 유튜브 채널 ‘안녕하세요원이입니다잘부탁드립니다’에는 ‘원이가 예측한 미래’라는 제목의 영상이 게재됐다. 이번 영상에서 원이는 최근 음악방송 무대에서의 춤 실수 논란에 관해 이야기하며 “제가 안무 틀린 걸로 고통받았었다”고 입을 열었다.그러자 미나미가 “말할 게 있다”며 원이와의 에피소드에 대해 설명했다.…",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/07/135154206.1.jpg",
+      "date": "2026-12-07T02:42:00+00:00",
+      "source": "YTN star",
+      "related": [
+        {
+          "title": "“내가 틀린 건 틀린 것”…리센느 원이, 안무 실수 논란에 결국 눈물 쏟았다",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HcURuV19RNDIxbkM1R3JKN2RsWVJOU3IzTDNCNE9VOHpRei02M3U4eFFlYk5reHNpMHJPVDl0QllUbmlzenVLM2s2ZkxhbklSdDA4NlYxMTU?oc=5"
+        },
+        {
+          "title": "리센느 원이, 무대 안무 실수 인정하며 결국 눈물…“아직 갈 길 멀어”",
           "source": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4Zkc1NUVfUHNFdHRVSXFrNG5nZnV3eXpmaWtHSVpKWUtTSV95bU9EYTl3OUQydFRsZEtIWVN2aVNYNTdIM3ZCcjBRTDlidUR3VGpIYW9MdlB0Ti04NE1naWoyNkVtYVkzMGYxdGI1bllXTVNC0gFmQVVfeXFMTVdUY0NRMUNDOFYyZC1RcWowN0lmWGIzU1B1cjQ3ZjViYWl1T2tGa29Jb1NtV1dIYVUwcFl5YUxLYmtpUnNuUkluVEJHTlM3UGU3S25HXzRUZ0ZVc0FFcU9vQUhqck1n?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBYlNmY2FYQm5rcS1ESjg1eTBIaV9yU3FLaWgybmlGUXR0ZUwxcU5lSDc1RlpvclhlLXdNaUEzR25GTmVMQ2VlczhpU3lodk53Sl9EMUlnZjBJZzVMbFQ5SUlQbkU5X25acWo5TndWTjZTQWpXZ2plQW5vcUpId9IBZkFVX3lxTFBHV2JJblVmZHFMV1FfcU5MRWVILUdHcGNTLWZ1QnJEQlVLOFdtVUwwTWoweEwwOHltUEhRTWs5Y1VqSXFpc2pWREZPUlpIbU9makh4TVFsczV6Z2QwQW84ZjFZYTJaQQ?oc=5"
+        },
+        {
+          "title": "리센느 원이, '앵콜 라이브 혹평' 미래 못 봤다..\"논란만 안 터지면 된다\" 무색 ('안원잘부')",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTRCX3lXYUhENGVzQjFzREdLWTJUdnhPRjNCTDY2V3pONGdWdVRwWVFvZ0NBYVpla2xvWTFwendSZ3dpUlR4em5sTVd2NEc2UVJyQjlxaVY2QUxSc3A2UUcxZXUtNGpoNVhhSG1rdXdrM1JObDBMZDBDbWhXd3NXQW91T1hvQWR4SDZMbnRObw?oc=5"
         }
       ],
       "summary_source": "동아일보"
     },
     {
-      "title": "대한상의, 제주서 찾아가는 사회적가치 페스타 첫 개최",
-      "link": "https://www.yna.co.kr/view/AKR20261206012300003",
-      "summary": "(서울=연합뉴스) 김민지 기자 = 대한상공회의소(이하 대한상의)는 지난 5일 서귀포 호텔 빠레브와 제주월드컵경기장 옥외 광장 일대에서 '2026...",
-      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206012300003_01_i_P2.jpg",
-      "date": "2026-12-06T03:00:04+00:00",
-      "source": "연합뉴스",
+      "title": "골키퍼도, 포백도 다 '검빨'이다! 서울, K리그1 베스트11 독식 \"김진수·야잔·클리말라...\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tdmU0T0J5ZmpsaFFZd2xRb2xrdXhDYnZqZVY5OXY4cC0yc0ZmaXdTSVZ6UFBWQmlzRzJRVzNCMm9oVUF2LTUyRTZGRjhkWXcwNDZIaTBlUEpuMHdiZ2gzZ1ZPeENpcUhXQWfSAW9BVV95cUxOQUo2d0thXzNHOC1SZnh6cWtUSnNfTFQyOXRfU1pXbjlyMFVKemJjNFAwR1h0RnRRTFRtb0RjZWp1b0tUZHFqOEJnenhVUUVuQ09KaFhWeTVBdDB0U0Z5YkhsbXl1T190YzFkdzJ4RDA?oc=5",
+      "summary": "10년 만에 리그 정상을 탈환한 프로축구 K리그1 FC서울이 구성윤, 김진수, 클리말라 등 베스트11에 무려 7명의 수상자를 배출하며 우승팀의 위용을 과시했다.한국프로축구연맹은 7일 K리그 대상 시상식에 앞서 하나은행 K리그1 2026 베스트11을 발표했다.연맹은 각 구단으로부터 포지션별 후보 명단을 제출받은 뒤 후보선정위원회를 열어 3배수의 후보를 추렸다. 이후 각 구단 감독(30%),…",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/07/135154150.1.jpg",
+      "date": "2026-12-07T03:43:32+00:00",
+      "source": "머니투데이",
       "related": [
         {
-          "title": "대한상의, ‘찾아가는 사회적가치 페스타’ 제주서 개최",
-          "source": "브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wWXJGRjluQ1JvQ1haZkhnd2hPcllNbzNxbmx2bm1DQVRhRmZMNlVzd0dsWjh1N1ZSYnE3T0pPUl9LSEVBX21BUGZpZ1RhaXM0WDk4SklHU3owdw?oc=5"
+          "title": "인천유나이티드, ‘K리그1 베스트11’ 6명 후보 배출했지만 수상은 불발…아쉬움 삼켜",
+          "source": "인천일보",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SSWo2SlVCYWNLVW85S3pWRE1zNXdxUnh4Y1VoSTNmM1NQeFN3d3BBZWE3bzJydHB3UFRkc3ZJUzFfV2dieVMzRlItd1AtQkstMVRneGc2VnlCalpJN3llQVo1Z041blNqOS1EODU1Y1c?oc=5"
         },
         {
-          "title": "'지난해 승강 PO→올해 파이널B 1위' 제주, 부천 3-0 완파하며 유종의 미...세르지우 코스타 체제 첫 시즌 7위 마감",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb1c1b3Z0eEY1dDcweUdFWTNpaFBQTzBmSkRDM2lMenNwYU1abzF2Q0U4MnRTUV9XNWNXSVgxRVB3ZVpkc2hFUm5nczFJdG51aUM0Qk1Xbm03MEhvSHExRFJOb1BnclFUZENLZ2dwNDlCVTd4Zlp6RlIwM0NoanN0OTE5aw?oc=5"
+          "title": "10년 만의 K리그1 우승 서울, 베스트11 7명 배출…수비수 싹쓸이",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MLWRvVkw1Yk1Ma3dhV1Rma19ZN3NabGd6VDEtSkI1VmZ3OWpCTEF0NHhjZUlRMHRZSnB3S0ZQMjQ0N3Zab1U5YWtGVUlkeHlHM1pvMmlmUE53M3MwUGtNLTA5T1hPZw?oc=5"
         },
         {
-          "title": "'K리그1 승격 첫 시즌' 부천FC1995, 제주 원정서 유종의 미 거둔다...김민준 앞세워 제주 상대 리그 첫 승 도전",
-          "source": "미주중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ob2wyMnByU1puSUVkZVFlVmlsZlBwcUJkUjVoOTRPVHp2eldRTTlrMHdHZndEUV9nelAwRkVMRmdyandnYk93YVdMbThlZFBZV1lGc0ZqejRzWEdCUkxKX2h3?oc=5"
+          "title": "득점왕 야고＋도움왕 이동경…K리그1 울산, 13년 만에 동시 배출",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yOFBMLVdLeWRCNy1QSThRQ2U2aGNDMy1nSGhlb3RaT2UyM0dSdVQ2ZWFDaEVmWmtSYmlIUXlpXzdZOTQ2WWJndWROYmYzMnlBNE1mVVRLYUJJM0XSAWBBVV95cUxOUjhfZ3FXblEtN1dUR3RnWlp3QUxTTFpDeXdiMTVBM1oyX2ctUXN6TlgtVVNXSGFkX2J0UGVnX2tjN1RjSjh5eG1lMXhxbUhpSGd3Ync0QnlZa3NHM2F4ODM?oc=5"
         }
-      ]
+      ],
+      "summary_source": "동아일보"
     },
     {
-      "title": "9일 의총 보고뒤 15일 국회 처리?…민주당, '조희대 탄핵 열차' 시동 임박",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879595&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 더불어민주당 김민석 대표가 4일 국회 의원회관에서 취임 후 처음 열린 확대간부회의에서 발언하고 있다.더불어민주당이 정기국회 종료를…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261206/202247456.jpg",
-      "date": "2026-12-06T12:09:00+09:00",
+      "title": "\"'내신냥이'가 '허위 글' 자백\"…\"그걸 믿나\" 부글",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880455&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "초소형 카메라와 AI를 이용한 내신 부정행위 논란과 관련해, 해당 고등학교가 \"게시글은 허위로 확인됐다\"는 공식 입장을 내놨습니다…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247657.jpg",
+      "date": "2026-12-07T11:25:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "흉기 살해 전 중학교 3차례 답사…휴대폰엔 '배치도'",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879722&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 세종시 중학교 흉기살인 피의자 35세 김건학세종시 한 중학교에 침입해 교직원 2명에게 흉기를 휘둘러 1명을 숨지게 한 김건학이 사…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261204/202247196.jpg",
-      "date": "2026-12-06T12:09:00+09:00",
+      "title": "식사 전 늘 손 닦았는데…식당 물티슈 '반전 실태'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880811&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 물티슈 서울특별시 민생사법경찰국은 서울 소재 위생용품 제조업소 40곳에 대한 관리 실태를 전수조사해 자가품질검사 미실시, 기준·규…",
+      "image": "https://img.sbs.co.kr/newimg/news/20230817/201822024.jpg",
+      "date": "2026-12-07T11:25:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "'60여 년 연기 외길' 거목 이호재 별세…전날까지 무대 투혼",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879711&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 원로 배우 이호재 별세반세기 넘게 연극, 드라마, 영화 등에 출연하며 왕성한 연기 활동을 해온 원로 연극배우 이호재가 어제 오후 …",
-      "image": "https://img.sbs.co.kr/newimg/news/20261206/202247472.jpg",
-      "date": "2026-12-06T12:09:00+09:00",
+      "title": "축구공 맞은 아이 배에 혹, 알고 보니…\"기적 생존\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880653&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "축구공에 배를 맞은 덕분에 암세포를 발견했다는 해외 사례가 보도됐습니다.현지 시간 4일 호주 매체인 키드스팟 등에 따르면, 시드니에 사는 6살 …",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247677.jpg",
+      "date": "2026-12-07T12:56:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "2차 세계대전 이후 처음…두건 씌워 14명이 총 쐈다",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879490&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 2009년 포트후드 기지 총기 난사범 니달 하산17년 전 미국 육군 기지에서 총기를 난사해 13명을 살해한 전직 군의관 니달 하산…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261206/202247437.jpg",
-      "date": "2026-12-06T12:09:00+09:00",
+      "title": "\"남편 생일인데 돈이 없어요\"…댓글창 '깜짝 선물'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880118&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "남편의 생일을 앞두고 한 아내가 온라인에 고민을 털어놨는데요.그런데 댓글창에 뜻밖의 선물들이 쏟아졌다고요?지난 4일 SNS에는 \"곧 남편…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247601.jpg",
+      "date": "2026-12-07T11:25:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "\"한 달 300개씩\" 좀비처럼…대문에 버젓이 \"합법 이용\"",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879481&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 불법사이트 메인 화면에 걸린 배너 광고정부가 불법사이트 통합 대응 방안을 발표한 지난 8월 20일, 한동안 접속이 차단됐던 불법사…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261206/202247445.jpg",
-      "date": "2026-12-06T12:09:00+09:00",
+      "title": "노상방뇨에 \"뻗쳐! XX야\" 몽둥이질…사적 응징 논란",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880505&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "이달 초, SNS와 여러 인터넷 커뮤니티에 '사적 응징' 논란이라는 취지의 제목으로 화제가 된 영상입니다.주택 밀집 지역에서 검은 옷차림의 남성이 노숙자로 추정되는 남성을 겨냥해 이렇게 소리칩니다.이 남성은 엎드려뻗쳐 자세를 취한 남성에게 잇따라 몽둥이를 내려칩니다.화면 속 남성이 일대에 노상 방뇨를 하다가 적발된 것으로 추정됩니다.[엎드려뻗쳐.",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247670.jpg",
+      "date": "2026-12-07T11:25:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "\"내가 운전 안 했다\" 잡아뗐는데…'바지 색깔'에 딱 걸렸다",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879574&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 춘천지법음주운전 측정 요구를 거부하고 \"내가 운전하지 않았다\"며 잡아뗐다가 1심에서 법정 구속된 30대가 항소심에서…",
-      "image": "https://img.sbs.co.kr/newimg/news/20260906/202219468.jpg",
-      "date": "2026-12-06T10:08:00+09:00",
+      "title": "온몸에 불붙었는데도…현실 속 진짜 '영웅' 11명 살렸다",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880121&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "배트맨도, 슈퍼맨도 울고 갈 현실 속의 진짜 영웅이 등장했습니다.목숨을 건 용기로 수많은 사람을 구해낸 카자흐스탄의 영웅부터 만나보시죠.한 소방…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247613.jpg",
+      "date": "2026-12-07T10:48:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "불난 줄도 모른 채 참변…혼자 터널 빠져나간 운전자",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879164&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "중국 푸젠성의 한 터널에서 불이 나 26명이 숨졌습니다. 플라스틱 제품이 실린 트레일러에서 불이 시작됐는데, 유독가스가 빠르게 번지면서 터널 속 사람들이 참변을 당했습니다.",
-      "image": "https://img.sbs.co.kr/newimg/news/20261205/202247406.jpg",
-      "date": "2026-12-06T10:09:00+09:00",
+      "title": "중고 카메라 팔다 범죄자 될 뻔?…수상한 환불 요구",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880120&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "중고거래를 하다가 자칫 범죄에 연루될 뻔했다고요? 최근 SNS에는 175만 원짜리 카메라를 중고로 판매하려다가 수상한 일을 겪었다는 글이 올라왔…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247603.jpg",
+      "date": "2026-12-07T11:25:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "캠핑장 덮친 SUV에 6살 숨져…\"바닥에 앉아 못 봤다\"",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879163&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "경남 거제의 한 캠핑장에서 SUV 차량이 어린이 3명을 치는 사고가 났습니다. 차량이 주차 공간으로 진입하다가 아이들을 못 보고 덮친 겁니다. 이 사고로 6살 여자아이가 숨졌습니다.휴일 사건사고, 김규리 기자가 취재했습니다.",
-      "image": "https://img.sbs.co.kr/newimg/news/20261205/202247404.jpg",
-      "date": "2026-12-06T10:09:00+09:00",
+      "title": "대전 '30대 여성 강도살인' 남성 신상공개 여부 오늘 결정",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880529&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 대전 도안동에서 30대 여성을 살해한 혐의를 받는 30대 남성 A 씨가 지난 3일 오후 구속 전 피의자 심문을 받기 위해 대전둔산…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247634.jpg",
+      "date": "2026-12-07T10:00:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "\"배신 DNA 끊어야\" vs \"합쳐야 이긴다\"",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879166&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "이어서 정치권 소식입니다. 야권에선 주말인데도 장외 세대결이 뜨거웠습니다. 장동혁 대표와 한동훈 무소속 의원이 동시에 경북 영주를 찾은 건데요.",
-      "image": "https://img.sbs.co.kr/newimg/news/20261205/202247409.jpg",
-      "date": "2026-12-05T22:21:00+09:00",
+      "title": "이 대통령, 빗속 '청와대 관저'에서 첫 출근…김 여사가 배웅",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880667&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 취임 후 청와대 관저에서 첫 밤을 보낸 이재명 대통령이 7일 김혜경 여사의 배웅을 받으며 출근하고 있다.이재명 대통령이 오늘 청와…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247651.jpg",
+      "date": "2026-12-07T10:30:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "오스카 향한 '가능한 사랑'의 가능한 도전",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879167&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "지난 9월 베니스에서 시작됐던 영화 '가능한 사랑'의 수상 행진이 내년 3월 오스카를 향해 한 발짝씩 다가서고 있습니다. 이번에는…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261205/202247414.jpg",
-      "date": "2026-12-05T21:55:00+09:00",
+      "title": "올해의 사자성어 '무치지치'…\"부끄러움 없음을 부끄러워해야\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880637&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "대학교수들이 올해 한국 사회를 상징하는 사자성어로 '부끄러움이 없음을 부끄러워해야 한다'는 뜻의 '무치지치(無…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247646.jpg",
+      "date": "2026-12-07T10:23:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "대마도 몰린 한국인 원정대에…마운자로 제조사도 경고",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879132&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "비만 치료제 마운자로 제조사가 한국인들의 일본 '원정 구매' 열풍 탓에 현지 당뇨병 환자들이 의약품을 공급받기 어려워질 수 있다고…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261202/202246180.jpg",
-      "date": "2026-12-06T07:53:00+09:00",
+      "title": "\"상사에 복수하려고\"…부산 지하철서 라이터 꺼내더니",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880119&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "부산에서 달리는 지하철에서 한 남성이 불을 지르려다가 붙잡혔다고요?경찰에 붙잡힌 20대 남성은 직장 상사의 괴롭힘에 보복하려고 범행을 저질렀다는…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247602.jpg",
+      "date": "2026-12-07T11:25:00+09:00",
+      "source": "SBS 뉴스"
+    },
+    {
+      "title": "\"요즘은 세단 타고 환경미화?\" 경찰 신고 '논란'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880108&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "도로변에 세워진 중형 세단 1대가 온라인에서 논쟁의 대상으로 떠올랐습니다.지난 3일 SNS에 '요즘 환경미화는 세단 타고 하나 봐'…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261207/202247586.jpg",
+      "date": "2026-12-07T08:23:00+09:00",
+      "source": "SBS 뉴스"
+    },
+    {
+      "title": "\"여보 나 뭐 해야 돼?\"…'제 2인생' 도전장 낸 60대들",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879977&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "1964년부터 74년 사이에 태어난 '2차 베이비 붐 세대'는 950만 명이 넘습니다. 정년 연장 논의가 활발하긴 해도, 이들의 은퇴는 이미 진행형입니다.회사 밖의 냉혹한 현실에 주저앉지 않고 제2의 인생을 개척해 가는 60대 퇴직자들을, 김민정 기자가 만났습니다.",
+      "image": "https://img.sbs.co.kr/newimg/news/20261206/202247539.jpg",
+      "date": "2026-12-07T08:23:00+09:00",
       "source": "SBS 뉴스"
     }
   ],
   "international": [
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
-      "date": "2026-12-05T21:48:29+00:00",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+      "date": "2026-12-07T01:32:32+00:00",
       "source": "BBC"
     },
     {
-      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-      "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
-      "date": "2026-12-05T23:31:49+00:00",
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
+      "date": "2026-12-06T23:34:57+00:00",
       "source": "New York Times"
     },
     {
@@ -322,27 +285,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-      "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-02.45.05-1796525179.png?resize=1200%2C675",
-      "date": "2026-12-06T02:51:02+00:00",
+      "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+      "link": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
+      "summary": "Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1626fe8c-1796613886.jpg?resize=1920%2C1440",
+      "date": "2026-12-07T04:02:28+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "date": "2026-12-06T03:21:21+00:00",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+      "date": "2026-12-07T00:45:21+00:00",
       "source": "BBC"
     },
     {
-      "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-      "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-      "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Gambia-marbles-PROMO/05int-Gambia-marbles-PROMO-mediumSquareAt3X.jpg",
-      "date": "2026-12-05T13:23:06+00:00",
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06INT-ukraine-commander-plgw/06INT-ukraine-commander-plgw-mediumSquareAt3X.jpg",
+      "date": "2026-12-06T23:09:18+00:00",
       "source": "New York Times"
     },
     {
@@ -354,27 +317,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-      "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-      "summary": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b14b04f-1796517967.jpg?resize=1920%2C1440",
-      "date": "2026-12-06T02:28:16+00:00",
+      "title": "US admits F-16 shot down by ‘friendly fire’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+      "summary": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796614678.jpg?resize=1920%2C1080&quality=80",
+      "date": "2026-12-07T03:38:10+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
-      "date": "2026-12-05T10:04:08+00:00",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg",
+      "date": "2026-12-06T13:04:25+00:00",
       "source": "BBC"
     },
     {
-      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-      "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-      "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg",
-      "date": "2026-12-05T05:01:08+00:00",
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
+      "date": "2026-12-06T23:01:32+00:00",
       "source": "New York Times"
     },
     {
@@ -386,27 +349,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-      "summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796523590.jpg?resize=1920%2C1080&quality=80",
-      "date": "2026-12-06T02:19:56+00:00",
+      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+      "summary": "Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796613829.jpg?resize=1620%2C1080&quality=80",
+      "date": "2026-12-07T03:24:48+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
-      "date": "2026-12-05T20:46:13+00:00",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+      "date": "2026-12-07T03:47:59+00:00",
       "source": "BBC"
     },
     {
-      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-      "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-      "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-china-nvidia-reax-bvjm/05int-china-nvidia-reax-bvjm-mediumSquareAt3X.jpg",
-      "date": "2026-12-05T09:55:43+00:00",
+      "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+      "link": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+      "summary": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
+      "image": "https://static01.nyt.com/images/2026/12/04/world/04Int-Stockholm-bar-dispatch-top-art/04Int-Stockholm-bar-dispatch-top-art-mediumSquareAt3X.jpg",
+      "date": "2026-12-06T05:01:10+00:00",
       "source": "New York Times"
     },
     {
@@ -418,27 +381,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-      "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-      "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AFP__20251207__87CG36X__v1__HighRes__DrcongoConflict-1765273220.jpg?resize=1920%2C1440",
-      "date": "2026-12-06T02:02:16+00:00",
+      "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+      "link": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+      "summary": "Malaysia's Transport Ministry says the search will ⁠be conducted intermittently over a cumulative period of 60 days.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-03-03T105501Z_1295278144_RC28E6AF24J8_RTRMADP_3_MALAYSIA-AIRLINES-MH370-1796610383.jpg?resize=1920%2C1440",
+      "date": "2026-12-07T03:15:58+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "date": "2026-12-05T19:04:15+00:00",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+      "date": "2026-12-06T16:45:33+00:00",
       "source": "BBC"
     },
     {
-      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-      "date": "2026-12-05T22:08:10+00:00",
+      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+      "link": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+      "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-gambia-election-pkmj/06int-gambia-election-pkmj-mediumSquareAt3X.jpg",
+      "date": "2026-12-06T21:15:58+00:00",
       "source": "New York Times"
     },
     {
