@@ -1,316 +1,369 @@
 window.NEWS = {
-  "updated": "2026-12-19T10:56:55+09:00",
+  "updated": "2026-12-20T10:44:21+09:00",
   "domestic": [
     {
-      "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
-      "link": "https://www.khan.co.kr/article/202612191003001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "summary": "이재명 대통령이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에서 발언을 하고 있다. 연합뉴스이재명 대통령은 19일 강금실 국가정보원장과 홍익표 통일부 장관 임명안을 재가했다.한·미 정상회담 참석 차 미국을 방문 중인 이 대통령은 18일(현지시간) 두 후보자 임명안을 재가했다고 김성완 청와대 대변인이 서면 브리핑을···",
-      "image": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261219.PYH2026121901450001300_P1.jpg",
-      "date": "2026-12-19T01:14:00+00:00",
-      "source": "KBS 뉴스",
-      "related": []
+      "title": "서울대도 22일 전체 학생 총회‥\"대법원장 탄핵 규탄 논의\"",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yUUM0TnF3SENmYnBpWU1hR2ZWcUpVTU4yRzg3MXRPeThaM2JQbHdWUUdRc0FpN0tzbVpNWElzU291TlhEekREMFA0WFZKcVpmMGo4REVnVGQydDAyRnFwbFlxWWpFcXZUcWVmZ214RGhmTlJVWWFfSNIBeEFVX3lxTE80RDZrTzBGZVY5cWRFc3pjSElqZ1BRLWFqWnAzSkRtNFRKa0lUZFFhUmM0aXlYOFowOG1aYUJVVHdzb1BHNGUyY3c1dTR0RTJBS242SHRiRWNGVUV5UjhXb0FhZDZFemllLVlYc1lWekVYODYzSjIzOQ?oc=5",
+      "summary": "조희대 대법원장 탄핵소추를 규탄하는 대학가 목소리가 시국선언을 넘어 학생총회로 이어지고 있다. 고려대 학생총회가 조 대법원장 탄핵소추를 규탄하는 입장을 새벽 시간대 공식 의결한 것을 기점으로 서울 주요 대학들의 집단행동이 본격화하면서 조 대법원장 탄핵 사태의 분수령이 될 것이란 전망이 나온다. 이번 탄핵을 강행했던 더불어민주당 등 범여권이 우려했던 상황이 현실화 됐다는 평가도 나온다.●…",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135230356.2.jpg",
+      "date": "2026-12-20T00:14:29+00:00",
+      "source": "MBC 뉴스",
+      "related": [
+        {
+          "title": "시국선언 넘어 광장으로 나오는 학생들…與 우려가 현실로",
+          "source": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUUNucEppT0FfNU5YaUVfMWtZYWk3SmZqQ3RFdnQwZExUb1NyZ2dGQnBHdUJlbENjdmk3d1AyN2d5NVVyV1VON29Gd0JnU01ZOWVOUy0takJvRTFNMk1OeTA3bGtyelRrQkNOaGx1QWFOcDFIMllR0gFmQVVfeXFMUG1lNzhydUxRQk15aVdfdS0xVC0yTDc1cGFNTHQ0Q0VZVlA4eTl2YUtHWVZKOXkzQUIyY2R0Mjh0blZVN290cGMzR0tuQ21mckx2WHNiN3RWclVvdGN4WVlER0FSWkhB?oc=5"
+        },
+        {
+          "title": "기성세대가 결정한 미래... 청년들이 화났다",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yM1c1RjRIN0pPYVNCR2xvYVl5REJBekhUYU85dVowMkVMRXNQV0xTSmhKQjJWOHhBNGIwU20xb045ZlkxNDZJMlVVSmYyamY0MnJXVjRudGtKSWI1dWo5bHBqMXdUNVltaTBBWFROc0pKSThxVGplVFlR?oc=5"
+        },
+        {
+          "title": "고려대가 물꼬 튼 학생총회…서울대·연세대·중앙대도 연다",
+          "source": "문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WQzRtZTROaUZJQkdVaWlkbGljb1V5Y0FoR3NIUWR5VGQ1VXFXVkZYbDR0U21ZZFhpc2ZOMndxU0FvZDlDRmVYSnZLUHJGV3FH?oc=5"
+        }
+      ],
+      "summary_source": "동아일보"
     },
     {
-      "title": "트럼프 “무역적자 용납 못 해”…주한미군 철수 가능성 시사",
-      "link": "https://www.hani.co.kr/arti/international/america/1292708.html",
+      "title": "핵잠·전작권 ‘속도’ 공감했지만…트럼프 ‘무역적자’ 새 청구서 내밀었다",
+      "link": "https://www.hani.co.kr/arti/politics/bluehouse/1292751.html",
       "summary": "",
-      "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/800/imgdb/original/2026/1219/20261219500128.webp",
-      "date": "2026-12-18T23:07:00+00:00",
+      "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/646/imgdb/original/2026/1220/20261220500021.webp",
+      "date": "2026-12-19T23:56:00+00:00",
       "source": "한겨레",
       "related": [
         {
-          "title": "트럼프 \"韓, 공짜 軍지원 받고 적자 안겨\"‥주한미군 철수 거론",
-          "source": "MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNS1oR3JXWFhCWHQxRHBxdE5MSTZRMm5Mb2ttRnVYVXFUVTBkRk1oUzRnSGNJeTFsT2V5Zk9iMkRPbmZRNExocXlsMWoxX1VITUFYaUFpblpaUkdkVDZhLS1DU3lMUFRRb2RuelllTF9JeWFaTVHSAXZBVV95cUxNYm1nNHZmdWNOZGdudlVfQl9UN2pPYzRCcGxnci1LcVVTMnYwQ1dNNWwtZXNHUmJKQy1IWXlNd19lNTRBX3dwVW9GckJ1RThhM0otbDZyN2NnTUNhMmVOOGZZSWJ4b3dKNHpWdkNSNWVCZUhUazJB?oc=5"
+          "title": "\"골프보다 비즈니스\"라던 트럼프… 한미 회담 다음날 골프장 찾았다",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2NpOVRBTkoxOFdOVk0wLUlZTk93enB3dlE0VHBnN2tjMk9Sa2NmVWQyc0lGYzJtc3JpRDJTUEVVekJjM2NoRGJLcEVLZkVuY1ZadzBfSmpiczFFMnBzMVlsLW1za283RFdQMTJWVkpZTmpqMUk2NTRESWdicElxUHFSMGs?oc=5"
         },
         {
-          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYlFJejZMdlJOTlRNNEplczR4T0hXRWFOOEh5WHZ3R05nM0ZoYTZSVi04WkpyQlViT0ViSFNMdXZaeXpBcndoRkVlQ1R2TDBkNTJzT1dhVWcydWvSAWBBVV95cUxPNUpjSTRUTnNPZllmTnUyZkR2Qi02a3VCRXk4MWg0WnBYRG5wQWk3Q1JubXNydUwwcWotbWNBV0ZCQmVnb0RzazlGbmJGY2FGTFluRGRpNTc3aDllS0hoYlI?oc=5"
+          "title": "청와대 \"진전 있었다\"지만…핵잠·전작권 합의는 불발",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sYUp0bWhfdVc1SS1odVhMUElDdU9UZW9OQWZrMm1rWVJuT1drNWF6cGR0eGVZbmhNZV9SdWJ5b1JlMmQwVGJmUlkxMi1CZ0loVXJ4eA?oc=5"
         },
         {
-          "title": "한미 정상회담 시작…이 대통령 “경제 안보 분야 논의”",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nNWFWZUVxd2xCNHlfVm1QWlJLNGFHdmdQc2hUcGFtZVkwQ0d0NFlydVpLbURlNVpseTFUOVBKYU5DclptT1p1T1lYM0VjbjhkWFE4Z3RseDA0S00?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "주말 내내 추위···일요일 수도권 제외 전국 곳곳 비·눈",
-      "link": "https://www.khan.co.kr/article/202612190921001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "summary": "기온이 큰폭으로 떨어진 지난 18일 서울 세종대로사거리에서 두꺼운 외투를 입은 시민들이 발걸음을 옮기고 있다. 연합뉴스토요일인 19일 서울의 아침 기온이 영하 4도를 밑도는 등 주말 내내 추운 날씨가 이어지겠다. 일요일인 20일에는 수도권을 제외한 전국 곳곳에 비나 눈이 내리겠다. 강원 산지에는 20㎝ 이상의 많은 눈이 쌓이는 곳도 있겠다.기상···",
-      "image": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261218.PYH2026121805450001300_P1.jpg",
-      "date": "2026-12-19T00:21:00+00:00",
-      "source": "경향신문",
-      "related": [
-        {
-          "title": "[오늘 날씨] 주말 아침 전국 영하권…밤부터 제주 눈·비",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RNzltVnAzTXl6bUk4bThvWWpFQnd3US1JdUhmLVJZU1VncktCZ1ZjSy1KZTgySVExVWI1b0ktNE1oVWoyYks4d2Fqc3pBUnI4WV9TSlpiZVliRkxuaUtna1F2S0sxczVzYnF30gFwQVVfeXFMTjVJWjBSNHpsNm5SNUJnYUYtbjZINi1EdVQzWm9nc2JCbGZYeWVPN3F1dWFOb05XZGJrSklUZ3U1TFZfUFlSaWs3eEYwSmktSDRsRmRIbmNUNmpWNEZSZFI1OVJjQ0hBd1pPcWxVdEF6Mw?oc=5"
-        },
-        {
-          "title": "서울 최고 2도 추위…내일부터 눈이나 비",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13YWV3ZHNJWUtiejhDektZOUJfbEJYN1lNb2NHcnB3RkJFYkk1RFU2aV9yZGQzZklVZm1vRUJwUXdGMG1PNjZzUGVPN3llYzJLdFladm9pMHAycWM?oc=5"
-        },
-        {
-          "title": "오늘 전국 대체로 흐림…북서쪽 찬 공기에 아침 기온 뚝 ↓",
-          "source": "SBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQMHpidFVnQUQ3VnltX0puUHhnM25GMmdHNVgzNjlPQnpKQTYxVUZkNEVkbTJrak42VHVsM3YyWERqVVJzTHpVeU5GQXBKUFNnaXMwaG1rLUFwbjNETEU0LUxZMXF0bGhya2c?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "트럼프 \"시진핑과 굉장히 가까운 관계…어제 4시간 가까이 만찬\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zS2UtSFRVeVRMaWQzQTg1aThMUUV3djFVT2pIQWJwTVhJM3BYdGI5QzRDUWlac2loWV9PSEROV0tpMi1xNHJSSWNsSnVyVnNra0RlYmVFN1hLVGJEMF9ZejhlWkNGRzN5UkZZWjhmckjSAXRBVV95cUxNMVFtWS1wakJkcGVTaFhoY01WWkl5R2JhSEpsdHgyRmIwS3UzWUE1OTFYeGRBTUNpX0lsc1JYODRjU0wxcDJmVWkzQml2SG9xa0szVldGNWNKNVpqcU1hVVg2YUFCbWx6bzA3S09CVW9IVFY5ag?oc=5",
-      "summary": "(워싱턴=연합뉴스) 홍정규 특파원 = 도널드 트럼프 미국 대통령은 18일(현지시간) '미중 무역전쟁'의 휴전을 연장할지를 놓고 중국 측에 몇 가...",
-      "image": "https://img.yna.co.kr/photo/etc/gt/2026/12/19/PGT20261219032201009_P2.jpg",
-      "date": "2026-12-18T21:21:31+00:00",
-      "source": "연합인포맥스",
-      "related": [
-        {
-          "title": "트럼프, 미중 무역휴전 연장 여부에 \"中에 몇가지 요구한 상태\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TQkV5QUZKNS12OWxjS3BEeFlnSFV3ZXFPMGNaYVF2ZFlrTEdrVFlrZDA0dVlYZ0ozNi15RDhndC13aVhtb3FFWjU4QkFlYVFMUkJMTXVFUGY1UjTSAWBBVV95cUxQUFlSN1hZejlsTGd1R0FlTTFyRlVMMkR6SWNWUVV4U296eDZkRV9KWTRUNE9yY3RpNUI5ODVxa0psTWZKVXVZOWYxTE9ObnlDVDY5N2FaYTBDeGdsQkdPWnE?oc=5"
-        },
-        {
-          "title": "미국, 정제용 원유 중구 수출 초기단계 논의 개시",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rQ2NoWWhLWUVBMFd3dEpUeEs0WnNobkJHRzR5OE5iMFNqcmtvUHgxc2MtTGloY3VPa2VEZHZMRXI3bWoxNEpSbndXMVFXZEotMWc?oc=5"
-        },
-        {
-          "title": "트럼프 “최상급 아닌 반도체는 중국에 수출…AI 규제도 협력”",
-          "source": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tbG4wXzdBbXdCZG1KZkd5MnptMjNtUEJhSl9JdWFUNWVRY1JSMGt0WXcydFUxVjBaZFg4NldNLV90Sjh1MjlLeFlsN1ZnZlBNYVR6ZmhNS1dBZw?oc=5"
-        }
-      ],
-      "summary_source": "연합뉴스"
-    },
-    {
-      "title": "대전 중리동 숙박업소 밀집지역 불…1명 심정지·30여 명 부상",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94Qkx0LWFrWmJ4STBhbDFxYU90Y2pCQWxlNTExUHNtbEJKUUxLLTNLR01vb1ZodW1pOXdveGE2TjRDWGlwWU9RX092YzlySVk4RzVHRklRUU9odDdGX1pVTFF6akdpUQ?oc=5",
-      "summary": "(서울=연합뉴스) 최주성 기자 = 한성숙 국무총리는 19일 대전 대덕구 숙박시설 화재와 관련, \"소방청은 가용 소방력과 장비를 총동원해 마지막까...",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121810160001300_P2.jpg",
-      "date": "2026-12-19T01:21:00+00:00",
-      "source": "KBS 뉴스",
-      "related": [
-        {
-          "title": "韓총리, 대전 숙박시설 화재에 \"인명구조 최선\" 긴급지시",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Sk9xZUFNamFQd19DYXR0OHpxOVd5V2hQYVdhXzJYclZkTGdEczR0YWwyWHBIUkZOUWQzOUpUUVFLa2ZEYmxfZVJpd3BnX2FOS05kOXI3Rk9IX2fSAWBBVV95cUxQZ3FUN0ZaRmdJbDF2UHFtWHJvTC1LUlExeksxSUotT2dyNmpHXzBQQVR5RmwySUU4MWZDWEdqWG5VMlBqemoyNU1zdzJPV29OZWJBdGktcEZmYXF4dnFBelc?oc=5"
-        },
-        {
-          "title": "한준호 행안부 장관, 대전 숙박시설 화재에 \"인명수색 총력\"",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wNDdqWmJCd012Z2hVUmZjeGgzVWRwdUpUb2pwcWlKOVZYdEFHQXV5S3BfM0dsc1JVZElkYUJyNHlOQ3dJdGNJQUFmUXJESTYtb2txWlIxWGQzOGNxUDBsWWdXd093ejBoQVFF0gFwQVVfeXFMTy1xeHoxOEg2NmQ4MHlpZlYtVG41dG1UWVYtNG5ZZE40czZfRk9Ub0RKQUNLNW9WbkdvTW9sNk44Wl9kR2NUYXR3M1BPVTQzTEdzVE1sQmlqQ0VrMVowa3VuRW84ZHhLakFzNHB5M1VZZw?oc=5"
-        },
-        {
-          "title": "[속보] 대전 중리동 건물 주변 화재 발생 '피해 주의보'",
-          "source": "국제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wbFdESjZWVmdvLXVoX0lCdHp6YkIwb1YyWW45dkJGakV4LVBhRXJBS3hBb2tfN1hmdFdVY2RjOTFNM0ptX25PZEdBV0xmOFJKSzlpZDVaR3lUWmZnSTR0SWstTVhFN1FyYzhaYzJR?oc=5"
-        }
-      ],
-      "summary_source": "연합뉴스"
-    },
-    {
-      "title": "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yZ19ETGJoNkpzR05DWFhpeXl2Slp4YjNTMTBGRFN6V3ZjSTFpWFpjOHVQUTlMemYwdjJUR3Fjc1hOMmtzZndpU0ZHbmlVZXNQckdhUko2bmgxblV3cmpIcTZZeFo0TkVXUkxwV2VlVkc?oc=5",
-      "summary": "(서울=연합뉴스) 정주호 기자 = 뉴욕증시가 인공지능(AI) 낙관론에 힘입어 18일(현지시간) 사흘 연속 오르며 한 주간 나스닥종합지수는 5.5...",
-      "image": "https://img.yna.co.kr/photo/reuters/2026/12/19/PRU20261219023901009_P2.jpg",
-      "date": "2026-12-18T23:32:44+00:00",
-      "source": "연합인포맥스",
-      "related": [
-        {
-          "title": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑]",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81M09EaDQzYi1yV1ljNkR4U283ZHh4b005bGlaVTNVU3pDOU5yeGY5dXNIMVdWR0hVSXVwcmpyX3g3VE1OTUJ6Zlpqa001SVNTdE1UVHYxQ1NBQQ?oc=5"
-        },
-        {
-          "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tYmZBR0VZblltT0ptT3ZzemJ2NGx0eXQ3MS1idTdCR3dmQWliYWdzRF9UUk5tNmUyT19ESkhPVTZjd3c5RXB0ZEt5TUEyMmV1bmZyRUxWSHQtem_SAWBBVV95cUxPajljb25qMTdaOEU3RGg4RzU1Q2tNSEFJUGI1cTdCRnF6eTZCaUVibEd1TW9FOEZEWmZodGZhcnpQZHlJcldka0h1cHhRZ0VSLVZPcHhwd05BTVZhNVEzT1M?oc=5"
-        },
-        {
-          "title": "유가·금리 악재에도 AI 반도체 랠리...월가는 '신중론'",
+          "title": "\"북미 회담 준비 불분명\"...트럼프, G20 사진에 한국 넣고 일본 빼고",
           "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxYVB1SVJxM0g2LW5YbTVKREsta3FBSGw0Wm9fLVl2X000UDFVNzdWLWx1c1hJRXRxc3gzb1VvdzQzYlpvQVV0RnJ3V2dyQk1BeUY5dkNQQVA4SFYyYnc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uTG0yakdXUEY0cHhNY3pWcm9MeXJlLUpzOGp0TU5sYkN0djNEYjdWaWxxbk5SSVliZ0Y5UnR1X3hDc3BaUlBTME5IWUpKeGNwd3pxX1pYOFZyRGtPd0E?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "[속보] 서울 광진문화예술회관에서 불…2명 병원 이송",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UaWNFNGo0Y3h2VmVRNm11Njc5Qmowbl8teHRtWW9DNEc0dTZtQ1JydmhfN1RwU3ZYak5kSkpOZnE1bTVQVDc0ZmpYYWR6VFJ3VktOUDR5WXAtX3YxNVRBMTVyc2QxbG8?oc=5",
+      "summary": "(서울=연합뉴스) 양수연 기자 = 20일 오전 8시 37분께 서울 광진구 자양동 광진문화예술회관에서 불이 났다.",
+      "image": "https://img.yna.co.kr/photo/cms/2022/12/12/39/PCM20221212000039990_P2.jpg",
+      "date": "2026-12-20T01:05:00+00:00",
+      "source": "연합뉴스TV",
+      "related": [
+        {
+          "title": "서울 광진문화예술회관에서 불‥2명 병원 이송",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jbHg3eUNhNS1zMU1vQWtRNV9KeUg4dGRYY0diOFAwMVJ1OWx5cDh0SHRVZkc0ZVRHRDFlVUQ4MkVzU3Vqd1FORG41ZU9DQ1B1N1hvNUhvc29OMHFxNWxadTVmeGd6aGJJSkRJU1BLanpQZzNkcks5LdIBeEFVX3lxTE1LSVFFMTRNam5ETkhmQVNxcTJYZC1oeWdSdjBCM2E3a2xjY2NUaGR1bllOSGhDd2ZGRDJ0MXoyenc3alhWZFpWcFN4WE5SNkRiRHBjNk5seEZvc0NGem40YnZkNEpJdUxBSzQzbEpvR2ozT3FWWEY3Nw?oc=5"
+        },
+        {
+          "title": "광진문화예술회관서 화재…3명 병원 이송(종합)",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90UFNYaVdkVERQeE5WbUJZM21iVWZvdncycktPVDlERlJ1bVZwTXNNdkRtQURnaUp0SHNaVzhjZGpDV2R2TVBnZnlKSGxPZFJmMlk5blVOYlJVWV9QYW5iSFg3N1rSAXhBVV95cUxNZWpHUElYUlVWSzVNbEdPMU5YZEFjZVhGTUc3aGp3a3hvbVRhUHpMZFoxQVJxR2xjRW5WY2F4aHVRSFpuX2kxRXc2NFREUTF3LTgycVJueENwTGc2SmkxMWNVd1dNeWhmTHF3bEtRQ2dJRFRPWE54NE4?oc=5"
+        },
+        {
+          "title": "서울 광진문화예술회관서 불…2명 부상",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92MkxsVnV2ajZPdl9YU3cxek1zb3c4LW9YbUVWQXZaS3hFZ0VjdEp4TDhwU3VuWUFleFlBWW1pbFVDcVpmMWNscndKS3lyZ3RzTklKNDVELW04UEU?oc=5"
         }
       ],
       "summary_source": "연합뉴스"
     },
     {
-      "title": "[AI박스오피스] '어벤져스' 100만 돌파하며 정상…'듄3'과 쌍끌이 흥행 예고",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZbzVMSnMwQUg4UUFuOGR0aEVmUHExUWFkXzliWUFHSndYWUN5SHlZODlNdDRkbVVWRVVHY19EQ2tYTWV5OWVPbEZTazNlY01zX2xxUFlDbTBLXy02?oc=5",
-      "summary": "영화 ‘어벤져스:둠스데이’가 3일 연속 박스오피스 정상을 차지했다. 19일 영화관입장권 통합전산망에 따르면 ‘어벤져스:둠스데이’는 전날 42만3771명을 동원해 박스오피스 1위를 유지했다. 누적관객수는 147만6669명으로 집계됐다.개봉 첫날인 16일 67만명을 모은 데 이어 이틀 만에 100만 관객을 돌파한 ‘어벤져스:둠스데이’는 사흘째 150만 고지를 눈앞에 뒀다.…",
-      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135229856.1.jpg",
-      "date": "2026-12-18T22:00:00+00:00",
-      "source": "뉴스핌",
+      "title": "한-미 정상회담 마친 이 대통령, 습지 공원 산책…순방 마무리",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObE5DZXZhQk9tMjRULUktM01YaWItdi1SMWs1TnUzb3BnOGc0UGw4b1pDc2ctWnM4QWJPNENBcVpTOXJESGk0VW1VanZEckNkZkdYbUY1Tzh0dDYxSTRKbEdaMlAxdTN6RGNZLVRsOUFyTzVV?oc=5",
+      "summary": "(마이애미=연합뉴스) 임형섭 설승은 기자 = 미국·페루 순방을 마친 이재명 대통령은 19일(현지시간) 귀국 전 순방에 동행한 기자단과 플로리다...",
+      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122001800001300_P2.jpg",
+      "date": "2026-12-20T01:23:00+00:00",
+      "source": "한겨레",
       "related": [
         {
-          "title": "‘어벤져스:둠스데이’, 3일 연속 1위…누적 147만",
+          "title": "공항 도착 행사 (마이애미 국제공항) - 사진 | 멀티미디어",
+          "source": "대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIbWJWQ3E3b3VncDBHSkViV0stbXJVYldtbzdiZG12eG5sNmVBNEhCNm9GczNfU3A5YkJFQjRoOVFqYW9OWmpjMWI4SFFmRFZ0d2lQT2FPaTJ4X19wYWRJTFktWnUzYm5Md3c?oc=5"
+        },
+        {
+          "title": "李대통령, 美·페루 순방 마치고 동행기자단과 소통…곧 귀국",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MQUVnU0ZkY3J1aHF3R3M3aUJLT096VmliR1IxcnR2ZjFERHY1cHdIc1cxN3lqbU9NTmlSU09IdTlwVnpTbmEwUW4wXzdreVlmbmk3TC1QU2hhN1nSAWBBVV95cUxQbHVWVndSckN0a2h2U0tTS3lHOFN3UnFPT19UUGdRMnhJTEJWdThGVmxlVUVlbHFVRklkdnROay1zVV9xYjRxZDZMcVc5ZXJZdmM4NWJEbWhfQ2xlYmRDRXU?oc=5"
+        },
+        {
+          "title": "[속보]'조희대 탄핵심판' 국회 대리인단...한동수·서상범 등 9인 포함",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YdTlmQ1ZaSUVDRDJGTGNaQ0NoWHJjSXdjZzhzUHJLSVlEYm83S3RXYTA2b2MwajJuNEQzdGVQUDNwMUo1RVhJdTZDck5HeXRKanZxbHhlZWdNSE5FY3Rwb2w4a2hwbklvOVUtUtIBckFVX3lxTFBFZ3g4Z08zMlloUGlIWVNIUV8zUEZNdGYxWm5nWkROZjRyQUJnb1g5aFp3TUZQLVkxclNBbHZqUlNWS3REZzBHYzlWY3JSYW5ZQzNiSkpDUUtLUGZiaTB0R3VYSzlMYXFPdE9sSDUtU0VvZw?oc=5"
+        }
+      ],
+      "summary_source": "연합뉴스"
+    },
+    {
+      "title": "귀여운 다람쥐가 무장한 채 비밀 무기고 습격…미사일·총격전 가득한 북한 어린이 만화[반도앨리스]",
+      "link": "https://www.khan.co.kr/article/202612200801001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "북한 아동 만화영화 <다람이와 고슴도치>의 한 장면. 북한 인민군 복장을 한 다람쥐와 고슴도치 등이 고향 ‘꽃동산’을 지키기 위해 승냥이, 족제비에 맞서 싸우는 내용이다. 조선중앙TV 갈무리지상에서 수류탄이 굉음을 내며 터지고, 하늘에서는 무장헬기가 기관총을 쉴 새 없이 쏘아댄다. 병사들은 적군으로 위장해 적 기지를 습격하고, 적군 사령관은 미···",
+      "image": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261218.f57e3c00b0254c7cb44da4bdb127224b_P1.png",
+      "date": "2026-12-19T23:01:00+00:00",
+      "source": "경향신문",
+      "related": []
+    },
+    {
+      "title": "BTS “무분별 폭력 희생 안 돼”…‘뉴욕 지하철 사망’ 재키 량 추모",
+      "link": "https://www.hani.co.kr/arti/culture/culture_general/1292745.html",
+      "summary": "",
+      "image": "https://flexible.img.hani.co.kr/flexible/normal/860/613/imgdb/original/2026/1219/20261219500564.webp",
+      "date": "2026-12-19T07:12:00+00:00",
+      "source": "한겨레",
+      "related": [
+        {
+          "title": "‘뉴욕 지하철 폭행’ 희생 중국계 이민자 장례식…“우리가 재키다”",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JTld3QzRmZ2p1ekt5a1hMQV9uNW9wMTJiUGpYNUFWSC1OMjZHZFBneTRRM0tRb3VZUlBLT2RTajhJVGpqdlVacmdxcUs4dXYzQjJDRFpzNThIRlU?oc=5"
+        },
+        {
+          "title": "BTS, 재키량 추모 \"누구의 생명도 무분별한 폭력으로 희생 안돼\"",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YNnU0S0taZ19oYzJOeHA5N0Z4YkVvTktYOC1XQVdpTXdiNXBZcTF0aHkybjJRZE9hRkxORlZoS0x0RjlubGNfNWRQTWdrS0FIc204M2dwNVJwTG_SAWBBVV95cUxOVU1YX1lLVXdPSEFEOXBFUldYZHdWTHpHQjlBYzl0Wl84ZmJ4LTIzRlFQeHpPblM4QjNrdlJ1eXZZV3JmUi1FOEFYdlhkSi16NE1XdXhoR05nN2lyMGNyT2c?oc=5"
+        },
+        {
+          "title": "귀갓길 아시안 이어 노숙인까지 집단폭행 숨져…美 청소년 '취약계층 폭행 촬영' SNS 유행",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tS2s2WFJUY0JseUxjNkhmZFhSN2JsN3l4eEFtSmhYMExIQ0RkdTNVU0daUjV5TzR3eDEyQTRHSG5lZ0g0RDVQVTYtdkFBUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tUk9GQlgtRDBUVVdFUEhlWHgxYjlBdDFJZkdYODU4TkliaFZlYUtrYUdRV2RXUmduZHBpYl9rTHRTY05BckFxcS0yRzdCS1lxX01mZGk2SnQ?oc=5",
+      "summary": "전국 아파트 평균 월세가 100만 원에 도달했다. 서울은 올해 들어 월세가격지수가 10% 가까이 오르면서 평균 월세가 처음으로 170만 원을 넘어섰다. 전국 주택 임대차 거래 10건 중 7건이 월세일 정도로 임대차 시장의 월세화도 빠르게 진행되고 있다.올해 3분기 가계소득이 1년 전보다 0.8% 늘어나는 동안 월세와 관리비 등이 포함된 주거 관련 지출은 4.9% 증가했다. 물가를 반영한…",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135230513.1.jpg",
+      "date": "2026-12-20T00:08:16+00:00",
+      "source": "매일경제",
+      "related": [
+        {
+          "title": "매물 사라진 전월세 시장...월세 폭등에 세입자 '비명' [굿모닝경제]",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45QnhBNHQ3RHBCdTkwb0Zyc1pBbS1NT2Q4NWlxeTJIYW04dEpPMHd2OWxCZ2dPdVNPa2hfZFpDcm81ZUY1VHpKWkFubURvcnU4cF9sZmFXcjJhamU5dHc?oc=5"
+        },
+        {
+          "title": "서울 아파트값 상승세 '마침표'?…KB도 97주 만에 하락 전환",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Nd0dLaXlfOTAwb21EQTBacTliMzd6NGhaZnZxRnBFT3Fvam5jcDZZQmpUQm1QWVRzSE1kbVdlQXp4dWF4M2lLNGJ5endvbUY0SlBtYlN5c3plQ0tPeXJ4aEJYWFNjQlA2SHfSAW9BVV95cUxNRnV2WllucENNazktM2s2MEl1R2MzRzhXbVVtNFJPdnFiWTM2dzIxcnZCMWN5NG9lMDVVc2d0QTQ1M3NDNjZ6OGZtdkZ2SnItYUl3dmh3ZURtLUJLblJseWo5U0VZclhDY2hfV3kwTFU?oc=5"
+        },
+        {
+          "title": "월세 100만원 시대…주거비 4.9% 뛸 때 소득 0.8% ‘찔끔’, 닫히는 지갑",
           "source": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FNFJNRnByOEpSYm9MYk5zTG8xRURIQ0VmZFVFNXBUVUJLNXZMLVJFMkFoaGo4ZS01QXVoOWJMdFBpTEFzV3FiRXpZNFZ0TXpaeTBrcm5iM3h2UGJlTlZtX3lnV2I4M1otT21tS3ljV0VxTGJZbmfSAWZBVV95cUxNbTU5OVFRTFYwWFptTXZLNXltTVp0Q2ZqU3VyYnFDUHhXdGh6eVhzbWZVOS1Qamt3NXNNZVc1dHhYeTZkNjZ4WEpoQ3g1VmpTRlVMWVN6M3R4UXhzQUJsN1hZa1psT3c?oc=5"
-        },
-        {
-          "title": "천안시청공무원노조, 영화 행사로 연말 피로 날리다",
-          "source": "브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WSFl6eDFpSWVJSExjc1lYRE1fQ0ZLY3BmWDB4WUF6WjFWQU5HMmRVUEsxMF84ejZwd3h4bFZJSm12OTR5MVlhM1NNeEF5a3d5WE56djNfNnVpUQ?oc=5"
-        },
-        {
-          "title": "‘어벤져스’ 105만 vs ‘듄3’ 18만···할리우드 대작 맞대결, 마블의 압승",
-          "source": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RVzBXMWRmMm9sR25kRmJHdUdVWHZ5VTM1TzNIeW1Cbm1OU2ZPbElpck1wY1p4dGNpUGNna0dTeVVtUWpCTmRhV3ZyQ1pRcEw4SDFkY2dJUmU0d9IBX0FVX3lxTE52YzdVT0t5alAyYTNDVWl0elRiZEtvbWdfY0FuVWp4STJvR1ljS3A0bmVLYTBWeWV4UGVFSE5kSG5HRXZCR2RZbWs2Q3QzNGZwd1QzZzJEdDJJZU5KUEh3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IUkhfdGwxZ0dCVzFiQnJyRV9qV2xDeWZIU3p1UWF5SUxuZVRMSk00dE9OT2Y1TXgya1Y0YnJMZmYteXE0V2FEMDNNOTViWkdYdGEzd3NqdENLSm1TMWVjT0tmRUlUQjUzaXRvRGpScDRUbmJPZUHSAWZBVV95cUxOUUJKQXJsa2pKRHFZWlJpQUY3WUNjbzY1TWtBekVwYnlhT2d5SXc2UUdfRmdIYVpCY0N5WTZOR3pZMEVpeHFzU0ZuTGJvTVZkSVNrWnRraU1WaHBzQXAweElfTmxSVUE?oc=5"
         }
       ],
       "summary_source": "동아일보"
     },
     {
-      "title": "정은채·김충재, 3년 연애 끝에 결별···“서로의 앞날 응원”",
-      "link": "https://www.khan.co.kr/article/202612182034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "summary": "배우 정은채(왼쪽)와 디자이너 겸 방송인 김충재. 프로젝트 호수·인스타그램배우 정은채와 디자이너 겸 방송인 김충재가 공개 연애 약 3년 만에 결별했다.정은채의 소속사 프로젝트 호수 측은 18일 “두 사람이 결별한 것이 맞다”며 “서로의 앞날을 응원하기로 했다”고 밝혔다.두 사람의 연애 소식은 2024년 3월 알려졌다. 이후 정은채는 작품 관련 인터뷰에서 김···",
-      "image": "https://img.khan.co.kr/news/2026/12/18/news-p.v1.20261218.9f71179d23dd467bb1526177979162c4_P1.png",
-      "date": "2026-12-18T11:34:00+00:00",
-      "source": "경향신문",
-      "related": [
-        {
-          "title": "정은채·김충재, 3년 열애 끝 결별…“응원하는 동료로”",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBESmRJbFJEdHl3RzRrempKclF6TFdxSjBGNUkxeDN2N2NxSVpsS3pVNVVQYTBTZy1ZX3c1MDZYamlMUXlJaUk1dl9pNjdnRl9lYkZPbC1jajZiSkxUVmc?oc=5"
-        },
-        {
-          "title": "정은채만 전 남친 팔로우 중…'결별' 임지연·이도현→김우석·강나언 SNS 살펴보니 [Oh!쎈 이슈]",
-          "source": "미주중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FRU5SbXJvVVU3RHpvNGl5bUxWeVRoZHFTQjhONUJVN2xBWGVrVGZVQldUR3F5UFBjQVdBbUl6Mk91WkJRbXVxTUF2aFJQVmJfNkRwWkxpb0loV3phamFhWnpB?oc=5"
-        },
-        {
-          "title": "“즐거운 연말 시작!”이라던 정은채, 크리스마스 7일 앞두고 김충재와 결별 인정",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XYmQ4aEFMTEVFYUdJSXJmUWNrS1ZfTHhxampUaEs5M25aZWl3NXdOYWZESG5ZbUlhLVhuaVJ5NER5YnlsU1liRjJwRE5Hd2x1SDA3TWNzaw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "\"최소 한 번은 우승했어야 할 세대\" 손흥민 라스트 댄스 앞둔 '韓 황금세대'...모레노 감독과 '우승' 한 풀까[오!쎈 천안]",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XRE9Sek5DSXgzNU12dVRydXlfTjY5YVRpV1ZnUE5BQlI5b3dLUy1BcHhCTzFJbmdCckNVZ2p3OUNGUmtsUG1nMGhQM3l3enZWOWFDQmhPZHhITEowVmZmWE91UWNvemVUT1HSAW9BVV95cUxNUHkwUXZnV1VaeEpnRlpTLU9UR0NzMFFKcW0wOGlqYXA2aTVtOTFwVTNfWFc0bjJlaUFwSUxya3ZVNi1ZUHp6aFpPbk9QcC1fUlh1LVhOdjJudjQ2RkNYZG5RTGtmOVEyVEFGS0hPZWM?oc=5",
-      "summary": "한국 남자 축구 대표팀의 로베르트 모레노(스페인) 감독이 정체성과 개성, 야망을 갖춘 팀을 만들겠다는 각오를 밝혔다.모레노 감독은 최근 임시 꼬리표를 떼고 정식 사령탑이 됐다.2026 국제축구연맹(FIFA) 북중미 월드컵 조별리그 충격 탈락 이후 홍명보 전 감독이 팀을 떠났고, 대한축구협회는 모레노 감독에게 임시로 지휘봉을 맡겼다.9~11월 A매치 6경기를 통해 2027…",
-      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135229845.1.jpg",
-      "date": "2026-12-18T20:09:00+00:00",
+      "title": "'어벤져스: 둠스데이', 4일 연속 1위...누적관객 219만 돌파 [박스오피스]",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ubERBX1BWa1g0b0JCUkV6cGx5UTZpLUU5X1lNM2cza29UWnI1VURvU2hLWkhEamhRaXhzakFQTjRodnZTZnh6ZEdrSkROaFJWWjJHUmNkdGlKaVNSaFloTU53Wlp0el9BZ0xvQmZ1LVlRaEnSAXhBVV95cUxOTnBTZDVfRURubXp5QktDTk1Ram9GMjV5aHJiV0VaV1h3TjFnVWc2WFlmX3l1Tm5yc3hJVW5XZUVUWWhUVGdkMGMxd2tHR0hHWTI2ZmRBalpFUmxYc1JPY01lZEtMTGJRRGJXdDJxTDZIZHp1RXk1NlE?oc=5",
+      "summary": "7년 만에 돌아온 ‘어벤져스’ 시리즈 5번째 영화 ‘어벤져스:둠스데이’(국내 12월16일 공개)가 개봉하자마자 전 세계 극장가를 초토화 하고 있다. 물론 평가는 엇갈린다. 그러나 이 작품은 평가의 영향이 미미하게 느껴질 정도로 폭발적 흥행력과 화제성을 보이고 있다.북미 극장업계는 이 작품이 북미 개봉 전날이었던 지난 17일 ‘목요일 프리뷰’(주요 영화를 개봉 전날 저녁 6시부터 자정까지…",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135230606.1.jpg",
+      "date": "2026-12-19T22:07:22+00:00",
       "source": "머니투데이",
       "related": [
         {
-          "title": "‘정식’ 감독된 모레노 “닭살 돋는 축구…손흥민 주장 유지”",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rcnNuYUlqWEFERjJOVktRM3lnamtfS2RoSkYwMnFsV1pCZTF4YmhHcnBSdHFoUFRyMWs0WFFCejB3Vm0xbVY0UDZMNWt5RXh5S1JFOFNRQlZITlk?oc=5"
+          "title": "마블은 영화가 아니라 '개봉일'을 팔았다 [이금준의 담다디談]",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XM1YzN19qUi1CZEx0OVQ5VU8xTDBaWnJzS0VSZWYwMTZpT2ZZZkdpcmR1UlNZbDVZUjFMSjRjYnBqZWlvQmkxMkp2NjBadw?oc=5"
         },
         {
-          "title": "‘정식 사령탑’ 모레노 축구 대표팀 감독 “야망 갖춘 팀 만들 것”",
+          "title": "로다주 1350억원에 감독 1080억원…'어벤져스' 출연료도 미쳤다",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XT2ZWUjBrQWZndkFaQ0VSLTA5Wk5QU0hEYkQyUU5RNThyZnNUbnh2RzB0OTFHdzVNSENmQzBuUTdmVVJqT2ptaXZMSDZHQzI1c3NKZTIxbFJYMEpSQ1IyaUc5RHHSAXhBVV95cUxPdnR4eWRfM3NWb3hEX2pnOHlCRU05MlpUQ1M1Q1NtTi1kYi14WUdRaUxydkpuVEVPaXQ4ZGlIUE13Q2hjVklWZ095Vl9GblVBQmE0S2kySmlFZkR6VklLVXdrc2JVNjAzeWI0S3pXUjZTbUROMUMxcEs?oc=5"
+        },
+        {
+          "title": "‘어벤져스: 둠스데이’ 하루 72만 동원하며 200만 돌파…‘왕사남’보다 빠르다",
           "source": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FNm5UYUJqdkRPTXExZTlWWFRVMm1jV2FXaHBTbVdHai0wWmNscXp1aDZSUHVCeldDcmxsUHllNzZDOVd5eHNSLUtuUE9WbGduazFad1NNTi11SDdaSTFyQ0JBU1NLazY1MGd3enB6RFZEQm5I0gFmQVVfeXFMTzdYUks0d0pyci0wbHlldVFlbGFsMElJdWt1Wm4taUI2MjNfOGtILXAxYURqQmlldDRkejM2d1JjOGR2RlFQblZGX1gzZ2JjR1dIMmE4bllLdnYtUHZYZVRkUHY3Q3FR?oc=5"
-        },
-        {
-          "title": "“주장은 손흥민…선수들 간절함 모아 아시안컵 전승”",
-          "source": "서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MRHZOOWdNNy0tNDRfY1labTVocVk2T2dVYzRENFpsbkxObTVDS3o5Unh4UXh2djFkM2E2T0V5bE1tLU5jblNRVVc0V0dIdFJOWFHSAVNBVV95cUxPYUgzNWJKMEdPWGZtREhZYWpNMXdWNE9yVFNtSDMzTHAwNkgyWEVTdjhycHRDMG9nNkJqaW9PRldnTUpwS2JsMUVQcVphblVBUkJvWQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UbF9GdmI1NGoyY3FOeWlwQy1EWEx5SFcxVDFwNEVRaEVuS0Z6TUtLRnQxMHlaV20yMVZZNU80ZzVLNGZTcV9rOFBjNE5iamlzemhycElFSU52X04tbXBieXUxOVNSM1c5cmxGZDRaQzAyRFdIaFhibVNJOUNndw?oc=5"
         }
       ],
       "summary_source": "동아일보"
     },
     {
-      "title": "트럼프 '주한미군' 압박 속…이 대통령 \"우리 스스로 방어\"",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900616&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 도널드 트럼프 미국 대통령 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에서 이재명 대통령을 바라보며 발…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261219/202251608.jpg",
-      "date": "2026-12-19T10:34:00+09:00",
+      "title": "프로야구 키움, FA 외야수 김호령과 4년 총액 55억원에 계약",
+      "link": "https://www.yna.co.kr/view/AKR20261220019300007",
+      "summary": "(서울=연합뉴스) 장현구 기자 = 프로야구 키움 히어로즈가 폭넓은 외야 수비 범위를 자랑하는 외야수 김호령(34)을 영입했다.",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220019300007_01_i_P2.jpg",
+      "date": "2026-12-20T01:15:13+00:00",
+      "source": "연합뉴스",
+      "related": [
+        {
+          "title": "FA 김호령, KIA 떠나 키움 유니폼 입는다…4년 55억원 계약",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BbnBKZ2J6aWRkSnd3UTk0TGZjV1pOLTc5SmxPMDUyOUdMaFFpWXhwcE56dHE0RXUxWm9RblJ6Q3FuQXREZzVIdk1Bc2tDWERhaTdXY25MR2JzTHVhRHZBU2xaNVHSAXhBVV95cUxORXh5MzJRcXdrSzVYNm1iNVNpNk5GU2g5dkpMMzJ5cllaZzcxenZDNFI3RzJNcXlzUjA2YVBvYmUyQ285RGVxeUdDOFoyMUhtVDJlUHJYaTlPbkRDR0FTb2x0VjV3ZWNxVXFJTk51NGxLZlc2dE5QUmQ?oc=5"
+        },
+        {
+          "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWF9tOWZfWWxvbjZiSU9paDhWWjdHb3RaTWZZbGd5VVduYjRNMUhTREl0WmZDSEJseG1Ud25qWnZYSnVqN0hUZjBDZmhRQnFRclFQeWdxdDduemxRb1M4bkwxcE1xanBqUVlzTlF0TzFPTlhXSk5aQjRRTTNuVXVuWTgtTQ?oc=5"
+        },
+        {
+          "title": "‘홍창기 100억 영입’ KIA, 설마 ‘4년 연속 꼴찌’ 키움에 김호령 뺏기나…아직 ‘마지막 약속’ 남았다",
+          "source": "미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fRzJFMkxHSEY5Ym1jT2R6emtmdUVTOXFnOTB6a0pUTFlNRVZBbThQcWdXb1Y1Nk1YMlFTa3B0aS1xQnY2cWhzUmIwYmFCN2stQ0dDZFpmWC1NbXF0bjVnYjFR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "스완지 엄지성, 2경기 연속골...스토크시티 배준호, 키패스 4개 펄펄",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02MEl5c3JCLWRKX0J0OEFnN1hxaGY4MkVSaDFoXzlmQ0Y2UEowSHRtSHdIY29GRk1PUzlpWGppYUpvRGt3TC1UUmFMdVNGcnVJZnZHalFkTHZjMkNn?oc=5",
+      "summary": "[OSEN=정승우 기자] 엄지성(24, 스완지 시티)이 2경기 연속 골망을 흔들면서 유럽 진출 후 처음으로 두 자릿수 공격 포인트를 달성했다.스완지 시티는 20일(한국시간) 영국 웨일스 스완지의 스완지닷컴 스타디움에서 열린 2026-2027시즌 잉글랜드 챔피언십(2부리그) 22라운드 프레스턴 노스 엔드와 홈 경기에서 1-1로 비겼다.3경기 연속 승리를 챙기",
+      "image": "https://www.chosun.com/resizer/v2/GMYDKNRWMUZTKYZQGE4TAZBQMU.jpg?auth=e775657fd659d94933c7b18acc5ca04f9d6c0d4ce41f6b58cd4cd05e4e96487e&smart=true&width=650&height=433",
+      "date": "2026-12-19T22:47:00+00:00",
+      "source": "뉴스핌",
+      "related": [
+        {
+          "title": "스완지시티 엄지성, 2경기 연속골 폭발 '시즌 6호 골'",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kNi04NTJrVWxqaEgxUHhZR0YyRlBhd0cwWVJKQlFoVWFHb2k3QUtlZ0dVLTJBYUt4S2tOY0JiWDdLWWxBWWNPV2FzQVA1Mjh0dXlLWDRvQUJFZm94S3A5enhhM1YzV3JiWGk5Z0VSNlFDSUt6RUtv0gF3QVVfeXFMTU51M3dPcTFoOTFrU01pdUJmYzNaNFN1b1NMbWxTeGxCS3hveTl3bGc2a0tDNzlQekdWeTkzNlo1bXEwYjlGVm9JS00tREY1WjJDdFhHdHRIaW5OSG83bFVUdWE1cnB5NzdkUXUtRXVJUkwwVGd6cG8?oc=5"
+        },
+        {
+          "title": "엄지성 또 터졌다! '12월 4경기 4골' 미친 득점 페이스→유럽 진출 첫 두 자릿수 공격P 달성...스완지는 아쉬운 1-1 무승부",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTjdfUk84ejZ3VWRkNjZ6MzlxUk0wX29US3RrenBNcVBWM0xaSGFLT24yV0xjdTFTd1VzOHpqY2NkMkdTTFJuNmJzTmRzb3NId3h2Z2lkTXhWbUtFbHVnN3FLRzFJdF8wWF82eXVCdU1fYTlZbGlTb2RTWnZIbG1Oek1yRQ?oc=5"
+        },
+        {
+          "title": "스완지시티 엄지성, 2경기 연속 득점포…시즌 6호골 신고",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zazJhMjNJd3lQaWQ5Vk9CZ1pkcGVOelk2dDM5THFERll4Wmt6SWkxbzhDclJwM09KNklDeG5OdnRqS0tOdGE0a2JoLTRpUmpTQjJ2N3ZlQU9EekXSAWBBVV95cUxNVlFpNFFkNTl6b25hWFBVX1gtaDhwcEh0S1hKRWQ1T2xnLTJSdTR3UG03a2ZuUVlCVmxISld1UE9ROW53RS0tc3dVbmV3XzI0N2Z0T2lTQjRnc08tS01GYXk?oc=5"
+        }
+      ],
+      "summary_source": "조선일보"
+    },
+    {
+      "title": "맨시티 홀란, EPL 입성 이후 상대한 26개 구단에 모두 ‘골맛’",
+      "link": "https://www.yna.co.kr/view/AKR20261220015800007",
+      "summary": "(서울=연합뉴스) 이영호 기자 = 잉글랜드 프로축구 프리미어리그(EPL) 맨체스터 시티(맨시티)의 '득점 기계' 엘링 홀란이 EPL 무대에서 만...",
+      "image": "https://img.yna.co.kr/photo/etc/epa/2026/12/20/PEP20261220038601009_P2.jpg",
+      "date": "2026-12-20T01:11:00+00:00",
+      "source": "KBS 뉴스",
+      "related": [
+        {
+          "title": "맨시티 홀란, EPL서 만난 26개 구단 상대로 모두 득점 ’대기록’",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0YU8wa0xHdlUwNVdqYmttSnZXUEdrUkdFeDNFXzFhdFZNTi0wM0JOTnVXVkJRY2tzY3A1aHVJMjB1QUd2Mlp6TlFCVlVERU5TWXJLS05UOHRDdFZ1dlFnX09iZWZwQlE?oc=5"
+        },
+        {
+          "title": "마레스카, \"시즌 출발이 이랬다면 곧바로 사인했을 것이다\"",
+          "source": "Manchester City FC",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU2Mxdm5DcFRkRVBEOU1nTDdHOWg3aDd3Q29veEVwMVZWSFBMN0dLZmpOSHZLR1RNSjZWZjJjRU9pbFZGSDNtT0J1R0ZiN201OXcyX3MzTlhaaVNZa3MtUDR4eWhkb3JiU3FYYnFGS2tURHhlRG9BT2tqeXZsSGdPVDdjOXJJTTdZUTM5NXljSWZldw?oc=5"
+        },
+        {
+          "title": "‘홀란드 멀티골’ 맨시티, 헐 시티 2-1 제압…아스널 승점 3점 차 추격",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uM3o5aVpEaF90Z25IVVVIcmI3S2N3WGxWNUxoYW5xTmFLXzc2UlBFS1JDOTU1WEZaekJNdnFKa2dSTDR4OXVTcllDR2E3eERpZGNBXzd3NUY1UDZQaWNDR1ZrNkV0MnM?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "블루베리 하루 한 컵…인지기능 관여 뇌 영역 혈류 개선 [노화설계]",
+      "link": "https://www.donga.com/news/It/article/all/20261218/135224495/2",
+      "summary": "블루베리가 뇌 건강에 좋은 이유는 항산화 작용보다 뇌혈류 개선에 있을 수 있다는 연구 결과가 나왔다. 고령자가 3개월간 매일 블루베리 한 컵 분량을 섭취했더니 뇌의 주요 항산화 물질인 글루타티온의 농도에는 변화가 없었지만 인지기능에 관여하는 뇌 영역의 혈류가 증가했다.미국 캔자스대학교 메디컬센터 연구진이 수행한 이번 연구는 국제학술지 ‘미국 임상영양학 저널(The American…",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135224469.3.jpg",
+      "date": "2026-12-19T23:00:00+00:00",
+      "source": "동아일보",
+      "related": [
+        {
+          "title": "‘이 과일’ 3개월 먹었더니…“뇌 혈류 개선에 도움”",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZYVRQY3lQcEZiQVJ5dDNVeS1pdENhOW9mN2poaHVsY0J2RnlnTm4ya2pIcHhtNVhvSC1aX2k0WEY1S2JvVGZuM0drWWp2QVlhNzNtUFJYWWRZZHM3RTU5QlpxNWvSAXhBVV95cUxPenFvaFZma2lFVDRhbUtMaXp4SnJyMExGcmN2S3l6NnpQb25WUC11ZG11dmNZSzRFdnVZcjRmMEdVQkVrMGprNkxqakc5SjdNM2NXcmxiNWpoeVEtOUZzamYtUmw1Z3pXLXE2azYyUE0tcVhpLWE2LXQ?oc=5"
+        },
+        {
+          "title": "블루베리 매일 한 컵 3개월, 노인 뇌 혈류 7% 늘었다…인지 개선은 아직",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pUkhRX1kxUk9WYWhLb3M0RXpINHY5blZMdnlwWnE2VDBoR2xVZDZGZk9xZnZyNk4zMkdNcl8yRzVVQ2hOYnFtV1VWTEpRTEhXUnJqSWlVeEQ0SEpFa2VTN1NGaU5BU2s?oc=5"
+        },
+        {
+          "title": "“치매 위험 낮추는 과일 따로 있다”…전문가가 권장한 일주일 섭취량",
+          "source": "라디오코리아",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IM2R1SmMwTTNFMDVRV3FGVXVoVXVvb3EySGlHLWc0YzhUc2MtXzdUQlo1VW1pWTRVSk0wN1h2YmJjUkxCWmhBYzVBUFhXZWoxZUR3QU54REJPMWtwaWxWTFJXdko?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "잠든 사이 뇌를 씻는 ‘물결’, 나이 들면 왜 약해질까[신경과학 저널클럽]",
+      "link": "https://www.khan.co.kr/article/202612200800011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "최한경 대구경북과학기술원 뇌과학과 교수나이가 들면 잠을 잘 자지 못한다. 자다가 쉽게 깨기도 하고, 자고 나서도 개운하지가 않다. 이런 일은 단순히 다음 날 일상을 불편하게 하는 것에 그치지 않는다. 퇴행성 뇌 질환을 비롯한 여러 노인성 질환의 원인으로 지목된다. 잠을 못 자면 왜 뇌 질환에 걸리기 쉬워진다는 것일까.현재 그 답을 찾으려는 뇌과학자들은 ‘뇌···",
+      "image": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261218.5de76fbc2dd240adbc71af0326ab7fa2_P1.jpeg",
+      "date": "2026-12-19T23:00:00+00:00",
+      "source": "경향신문",
+      "related": []
+    },
+    {
+      "title": "\"이름 걸고 쓰니 더 신뢰\"…SNS시대 부활한 '대자보'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901278&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "\"직접 인쇄해 붙이는 대자보는 준비하는 데 더 많은 시간이 들잖아요. 아무래도 종이로 된 글을 읽을 때 진정성이 느껴지죠.\"고려대…",
+      "image": "https://img.sbs.co.kr/newimg/news/20261220/202251746.jpg",
+      "date": "2026-12-20T10:40:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "지금까지 나온 치매약은 뭔가요, 그럼? [지식의 발견]",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896444&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "'치매 치료제'라는 이름으로 이미 나온 약들이 있습니다. 그런데 김대수 카이스트 뇌인지과학과 교수는 \"근본적인 치료는 현재 불가능하다\"라고 말했습니다.",
-      "image": "https://img.sbs.co.kr/newimg/news/20261216/202250746.jpg",
-      "date": "2026-12-19T09:52:00+09:00",
+      "title": "\"치매 모친 문 여는 시간\"…뇌과학자 아들 고백에 '울컥'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900019&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "혈관성 치매 진단을 받은 어머니를 위해, 뇌과학자 아들은 일상에서 무엇을 했을까요? 김대수 카이스트 뇌인지과학과 교수는 어머니가 처방받은 약을 …",
+      "image": "https://img.sbs.co.kr/newimg/news/20261218/202251468.jpg",
+      "date": "2026-12-20T10:39:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "'윤의사' 위에 '살인범' 긁어놨다…암장지에 남긴 낙서",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900561&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 낙서로 훼손된 일본 가나자와 윤봉길 의사 암장지 안내판윤봉길 의사가 순국한 뒤 암매장됐던 암장지 안내판이 낙서로 훼손된 사실이 알…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261219/202251622.jpg",
-      "date": "2026-12-19T10:09:00+09:00",
+      "title": "\"또 오작동이래\" 웃어넘겼는데…관리소 믿었다 '날벼락'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898446&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "'SBS <뉴스헌터스>'를 정확히 밝혀주시기 바랍니다. ■ <뉴스헌터스> ■ 진행 : 김종원, 윤태진 앵커■ 송지원 경기도 수원의 한 아파트에서 울린 '화재 경보', 제보자가 관리사무소에 문의하자 '경보기 오작동'이라는 안내를 했습니다.",
+      "image": "https://img.sbs.co.kr/newimg/news/20261217/202251134.jpg",
+      "date": "2026-12-20T10:40:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "\"파마 중 흘러내려\" 손님 화상…사과했던 미용사 '돌변'",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896467&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "'SBS <뉴스헌터스>'를 정확히 밝혀주시기 바랍니다. ■ <뉴스헌터스> ■ 진행 : 김종원, 윤태진 앵커&…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261216/202250763.jpg",
-      "date": "2026-12-19T09:52:00+09:00",
+      "title": "구치소서 목 졸라 실신시키고…\"신고하면 죽인다\" 협박",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901209&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 수감자 자료화면구치소에서 함께 구금된 수용자를 걸핏하면 폭행한 20대의 옥살이 기간이 늘었습니다.춘천지법 형사2단독 고범진 부장판…",
+      "image": "https://img.sbs.co.kr/newimg/news/20260930/202227213.jpg",
+      "date": "2026-12-20T10:39:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "과속하다 70대 숨지게 했는데 '무죄'…법원이 밝힌 반전",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900495&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 의정부지법 남양주지원전화 통화를 하며 과속하다 무단횡단하던 70대를 치어 숨지게 한 20대 여성 운전자가 무죄를 선고받았습니다.오…",
-      "image": "https://img.sbs.co.kr/newimg/news/20250630/202086536.jpg",
-      "date": "2026-12-19T09:52:00+09:00",
+      "title": "엔비디아 이사회 \"젠슨 황 복귀 어쩔 수 없었다\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901037&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 젠슨 황 엔비디아 최고경영자엔비디아 이사회가 의회에 보낸 서한에서 젠슨 황 최고경영자를 복직시킨 것은 어쩔 수 없는 선택이었다고 …",
+      "image": "https://img.sbs.co.kr/newimg/news/20261117/202241508.jpg",
+      "date": "2026-12-20T10:40:00+09:00",
       "source": "SBS 뉴스"
     },
     {
-      "title": "'선박왕' 잡은 내부 고발자…홀로 싸운 15년 [뉴스토리]",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900463&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "역대 최대 4천억 체납 '선박왕'...15년 만에 백기체납 세금 3,938억 원! 개인 세금 체납 1위였던 '선박왕' 시도그룹 권혁 회장이 15년간 버텨온 체납 세금을 전액 납부하기로 했다.",
-      "image": "https://img.sbs.co.kr/newimg/news/20261219/202251611.jpg",
-      "date": "2026-12-19T09:52:00+09:00",
-      "source": "SBS 뉴스"
-    },
-    {
-      "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 숨져",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900617&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 지난 16일 새벽 화재가 발생해 2시간 19분 만에 불이 꺼진 서울 서대문구 남가좌동 주택에서 소방대원들이 정리 작업을 하고 있다…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261217/202250972.jpg",
-      "date": "2026-12-19T10:31:00+09:00",
-      "source": "SBS 뉴스"
-    },
-    {
-      "title": "월 1000만 원 벌면서…소득 숨겨 기초생활비 타낸 무속인",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900539&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 한 무속인이 염주를 쥐고있는 모습 매달 1천만 원 이상의 고수익을 얻고도 기초생활수급비를 챙긴 무속인이 1심에서 징역형의 집행유예…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261219/202251616.jpg",
-      "date": "2026-12-19T09:52:00+09:00",
-      "source": "SBS 뉴스"
-    },
-    {
-      "title": "IQ 54인데 현역 입대…전역 앞두고 드러난 병무청 실수",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900281&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 신체검사 받는 입영 대상자들 (위 사진은 기사 내용과 관련이 없습니다.)지능지수 54인 남성이 병무청의 전산 입력 실수로 인한 잘…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261218/202251575.jpg",
-      "date": "2026-12-19T09:52:00+09:00",
-      "source": "SBS 뉴스"
-    },
-    {
-      "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900538&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 13일 서울 시내 주유소 모습전국 주유소 기름값이 31주 연속 하락했습니다.서울 휘발유 평균 가격은 5주 연속 1천800원대를 기…",
-      "image": "https://img.sbs.co.kr/newimg/news/20261219/202251615.jpg",
-      "date": "2026-12-19T09:14:00+09:00",
+      "title": "월세 밀린 집 문 열자…\"감옥 가고 싶다\" 흉기 위협",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901230&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲위 사진은 기사 내용과 관련이 없습니다.밀린 월세를 받으러 간 집주인을 흉기로 위협한 것도 모자라 집에 불이 났다는 신고를 받고 출…",
+      "image": "https://img.sbs.co.kr/newimg/news/20260812/202211626.jpg",
+      "date": "2026-12-20T10:40:00+09:00",
       "source": "SBS 뉴스"
     }
   ],
   "international": [
     {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "date": "2026-12-18T23:54:54+00:00",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+      "date": "2026-12-19T17:22:40+00:00",
       "source": "BBC"
     },
     {
-      "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
-      "link": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
-      "summary": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-Lebanon-Protest-qzjl/00int-Lebanon-Protest-qzjl-mediumSquareAt3X.jpg",
-      "date": "2026-12-18T10:27:39+00:00",
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+      "date": "2026-12-19T20:04:12+00:00",
       "source": "New York Times"
     },
     {
@@ -322,27 +375,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Belgian inmates stage prison break worthy of cinema",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-      "summary": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-01.29.17-1797643832.png?resize=1200%2C675",
-      "date": "2026-12-19T01:34:42+00:00",
+      "title": "Why are US servicemen leaving the military?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797729115.jpg?resize=1920%2C1080&quality=80",
+      "date": "2026-12-20T01:12:41+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-      "date": "2026-12-19T00:12:39+00:00",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+      "date": "2026-12-19T19:12:38+00:00",
       "source": "BBC"
     },
     {
-      "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-      "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-      "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
-      "date": "2026-12-18T19:23:25+00:00",
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
+      "date": "2026-12-19T18:17:53+00:00",
       "source": "New York Times"
     },
     {
@@ -354,27 +407,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-      "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-      "summary": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261218__E2YQ4HW__v1__HighRes__PeruMudslideAftermath-1797638614.jpg?resize=1920%2C1440",
-      "date": "2026-12-19T01:08:07+00:00",
+      "title": "Iraqi militias protest government disarmament order",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1797728373.jpg?resize=1920%2C1080&quality=80",
+      "date": "2026-12-20T01:00:05+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "date": "2026-12-18T21:45:15+00:00",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+      "date": "2026-12-19T15:59:59+00:00",
       "source": "BBC"
     },
     {
-      "title": "Germany Gives Vast New Powers to Intelligence Agencies",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-      "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-      "date": "2026-12-18T13:58:02+00:00",
+      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg",
+      "date": "2026-12-19T15:37:06+00:00",
       "source": "New York Times"
     },
     {
@@ -386,27 +439,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-      "summary": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797641457.jpg?resize=1621%2C1080&quality=80",
-      "date": "2026-12-19T00:52:41+00:00",
+      "title": "Jordan to execute three men for deadly church attack, state media say",
+      "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+      "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b27181e24-1797724190.jpg?resize=1920%2C1440",
+      "date": "2026-12-20T00:54:42+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-      "date": "2026-12-18T19:55:02+00:00",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+      "date": "2026-12-19T19:07:20+00:00",
       "source": "BBC"
     },
     {
-      "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-      "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X-v2.jpg",
-      "date": "2026-12-18T16:34:16+00:00",
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
+      "date": "2026-12-19T19:21:33+00:00",
       "source": "New York Times"
     },
     {
@@ -418,27 +471,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-      "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-      "summary": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25bec5f1e9-1797635782.jpg?resize=1920%2C1440",
-      "date": "2026-12-19T00:43:17+00:00",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797725122.jpg?resize=1920%2C1080&quality=80",
+      "date": "2026-12-20T00:05:33+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-      "date": "2026-12-19T00:33:50+00:00",
+      "title": "US says thousands of Somali refugees could be deported",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "date": "2026-12-19T07:27:23+00:00",
       "source": "BBC"
     },
     {
-      "title": "Why Europe Struggles to Stop Russia’s Shadow War",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-      "summary": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-nato-hybrid-kljq/18int-nato-hybrid-kljq-mediumSquareAt3X.jpg",
-      "date": "2026-12-18T09:41:58+00:00",
+      "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+      "link": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+      "summary": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-Lebanon-Protest-qzjl/00int-Lebanon-Protest-qzjl-mediumSquareAt3X.jpg",
+      "date": "2026-12-18T10:27:39+00:00",
       "source": "New York Times"
     },
     {
