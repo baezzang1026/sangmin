@@ -1,174 +1,363 @@
 window.NEWS = {
-  "updated": "2026-12-31T12:30:21+09:00",
+  "updated": "2027-01-01T12:37:54+09:00",
   "domestic": [
     {
-      "title": "인천 서해에 풍랑주의보…강화 등 5곳 한파주의보 유지",
-      "link": "https://www.yna.co.kr/view/AKR20261231083500527",
-      "summary": "(인천=연합뉴스) 기상청은 31일 오후 2시 30분을 기해 서해 중부 북쪽 안쪽 먼바다에 풍랑주의보를 발효한다고 밝혔다.",
-      "image": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
-      "date": "2026-12-31T12:28:15+09:00",
-      "source": "연합뉴스"
+      "title": "李대통령, 새해 첫날 현충원 참배…\"함께 행복한 나라, 함께 성장하는 대한민국\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVS1xRlFEQWNYbjlwNGdfaWM0UzAzRk9WdXNHc2M2RWJvcUZKNkt4OHZNS05LNHFnNHIycnk0cVhoSzVGM2JtY1JwS1k5U0RUMzlJbGM0X084a1Bl?oc=5",
+      "summary": "이재명 대통령이 2027년 정미년(丁未年) 첫 일정으로 현충원을 방문해 참배했다.이 대통령은 새해 첫날인 1일 오전 8시 서울 동작구 국립서울현충원을 방문해 현충탑에 헌화·분향 후 참배했다.이 대통령은 참배를 마친 후 방명록에 “함께 행복한 나라, 함께 성장하는 대한민국”이라고 적었다.참배에는 한성숙 국무총리와 이형일·배경훈 부총리, 한준호 행정안전부 장관을 비롯한 국무위원들과 임광현…",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301548.1.jpg",
+      "date": "2027-01-01T00:03:00+00:00",
+      "source": "뉴스핌",
+      "related": [
+        {
+          "title": "李, 신년사 “저항 있더라도 비정상의 정상화 추진”",
+          "source": "문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OdWVEb3JUaWdDcXBSSGx2U3R5WnVYSkJibXJTc1NXT3ZHZFROVUVYdVNBVTJSWF8zTW1jRXB3TllERDMyLWVlYmR4dzBWVDM4?oc=5"
+        },
+        {
+          "title": "李대통령, 새해 첫 일정 현충원 참배…“함께 성장하는 대한민국”",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hNkxoRFM3UHdhMHVTUnhvaHdlZGFSYUEwV0JiVURZNjVMM25ZdGlYQ0UzanBVTXJTamxkMm1UeDRIN1hDaHVVR2JFM1pXUQ?oc=5"
+        },
+        {
+          "title": "2026년 마지막 수석ㆍ보좌관 회의, 자리에 앉는 이재명 대통령",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UeUZfV0JaemttNzVqdENkVklKUzd6ZU4yelo2NFBaNC1kcV9TazhWMk1kX3o0NW1pOGYxRzFDazg2VjBsQXJHZEJXTFFiM2tuUWFaaVZwVzBXWnfSAWBBVV95cUxPc0N5TVc0VVU2bkUzV2sxX0JNQmhPclBmNm9OQXJvNXFfUzFJU2xWNTdTTERqT3RtNXlvZlpGaVhoTXRoQjNveDh6M0lPLXNOc0REX3FiZ2JXWXJySUZIZUU?oc=5"
+        }
+      ],
+      "summary_source": "동아일보"
     },
     {
-      "title": "‘안젤라 박과 이혼’ 김인석, 29살에 갑상선암 수술까지…“불만 있나” 제작진도 몰랐던 투병 (‘아침마당’)",
-      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MNTDONDEGNSTOYJYMEZWIMZQMY/",
-      "summary": "[OSEN=이인환 기자] 김인석이 29살에 갑상선암 수술을 받고 방송 녹화 내내 한마디도 못 했지만 제작진에게조차 투병 사실을 숨겼다고 고백했다.김인석은 윤성호와 함께 지난 30일 방송된 KBS 1TV ‘아침마당’의 ‘도전 꿈의 무대’ 개그맨 특집에 듀오 김빡으로 출연해 목소리가 제대로 나오지 않던 시절 녹화장에서 겪은 일을 털어놨다.김인석은 “지금까지 많",
-      "image": "https://www.chosun.com/resizer/v2/G42DGMBWMIZTEMBRMRSTMZTGMI.png?auth=9b0da5dc85bd688bf338af651bd566a5be4ec2e2897f319ac3232cef5ec218d9&smart=true&width=650&height=365",
-      "date": "2026-12-31T02:16:00+00:00",
-      "source": "조선일보"
-    },
-    {
-      "title": "李 “농어촌 기본소득 전라도 편향?…경북·경남 각 1개군만 신청”",
-      "link": "https://www.donga.com/news/Politics/article/all/20261231/135297379/1",
-      "summary": "내년 농어촌 기본소득 시범사업 신규 선정 지역이 전라도에 몰렸다는 지적에 대해 이재명 대통령이 “경북과 경남은 각 1개군만 신청했다”며 “경상남북도가 더 신청했다면 최소 3개군씩은 지정됐을 것”이라고 반박했다. 이 대통령은 31일 X(옛 트위터)에 “농어촌 기본소득 지역이 경상도는 적고 전라도가 많은 것을 두고 편향되었다고 비난하는 분들이 계시다”며 이같이 말했다. 이 대통령은 “경북…",
-      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135291281.1.jpg",
-      "date": "2026-12-31T12:27:47+09:00",
-      "source": "동아일보"
-    },
-    {
-      "title": "천대엽 권한대행 “대법원장 직무정지 초유 비상 상황…국민께 송구”",
-      "link": "https://www.hani.co.kr/arti/society/society_general/1294495.html",
+      "title": "김민석, 새해 첫날 “조희대 탄핵으로 헌정질서 바로 세울 것”",
+      "link": "https://www.hani.co.kr/arti/politics/politics_general/1294636.html",
       "summary": "",
-      "image": "https://flexible.img.hani.co.kr/flexible/normal/859/513/imgdb/original/2026/1231/20261231501333.webp",
-      "date": "",
-      "source": "한겨레"
+      "image": "https://flexible.img.hani.co.kr/flexible/normal/900/529/imgdb/original/2027/0101/20270101500780.webp",
+      "date": "2027-01-01T01:33:00+00:00",
+      "source": "한겨레",
+      "related": [
+        {
+          "title": "김민석, 새해 첫날 \"曺 탄핵으로 민주주의 세울 것\"",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlZMR2hoZ3lNMkxQTXU1eXYxbnNFNElMYkJXN1dtaTBKMllTQWJTMEVJWU9XSXBBS1luTWYzdng3eVQwOWV0eVRJYzJ3cW1zOWUybVBNa2tGQzJHNkFNZEZEcEFwLUN0c2NFY052OUZucmVJQ1R4U213THZybTV0NXY5YWw3LUtwZHFQTTloZjM?oc=5"
+        },
+        {
+          "title": "새해 첫 메시지 與는 '민생' 10번, 野는 '청년' 5번",
+          "source": "이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oUFhSM19TS3NJdURhelAzam1uc1BmQmxDdjlrRlJZMFNCekRWalNnX2VPelpwSGFCSjN2MkdvZERWN0s5YW94Sk1scWJhcEJESEtnTQ?oc=5"
+        },
+        {
+          "title": "“모든 걸 다 걸자”는 김민석 “조희대 탄핵으로 헌정 질서 바로 세우겠다”",
+          "source": "주간경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiUlRqcVhTb1FkRHJjV3YyWWtaeUpzRmVSSHVIdkg5SFlFWXdQVDJubUVoR2E2emdzMlNBY1k0Q2tUdEp5MmZIZkktV3lJWWNCSU5QYjVkazdPN2hpS1E?oc=5"
+        }
+      ]
     },
     {
-      "title": "돔구장 유치 고배 마신 충남···박수현 “추가 건설 정부에 건의할 것”",
-      "link": "https://www.khan.co.kr/article/202612311204001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "summary": "대규모 돔구장 부산 북항, 중규모 인천 문학경기장 선정충남, 천안아산역 중심 광역 교통망 내세웠지만 최종 탈락박수현 충남지사가 31일 SNS를 통해 대규모 돔구장 건립 후보지로 선정된 부산에 축하의 뜻을 전하면서 충남에 돔구장을 추가 건립할 것을 정부에 건의하겠다는 입장을 밝힌 글. 박 지사 SNS 갈무리정부가 추진하는 대규모 스포츠·공연 복합형 돔구장 유···",
-      "image": "https://img.khan.co.kr/news/2026/12/31/news-p.v1.20261231.796c731945564865b24c5a563f58768e_P1.png",
-      "date": "2026-12-31T12:04:00+09:00",
-      "source": "경향신문"
+      "title": "‘선박 기름 유출 피해’ 전남광주 재난특교세 지원",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfNkFWSnhfTmM0U1V0akdPVlVxYlhPZ0tncUVXRXVrM0VEMlU2SFJBUUFpU25ic09ZcTNDVUJJSGdLODJ0cUgwdUhoa0JXQlBzdHkxUHVjSFp5TkVlTkw1eXRiNFgzZw?oc=5",
+      "summary": "(제주=연합뉴스) 변지철 기자 = \"우리는 바다만 믿고 사는 사람들 아닙니까. 이렇게 해서는 해녀들 다 굶게 생겼어요.\"",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101033600056_01_i_P2.jpg",
+      "date": "2026-12-31T22:48:00+00:00",
+      "source": "KBS 뉴스",
+      "related": [
+        {
+          "title": "“닦아도 닦아도 안떨어져” 바다 덮친 기름에 제주 어민들 한숨",
+          "source": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNVh1Mmh2YUdLSVBjaWUycm56RTFSdXlERG5DYjJFN1p6cTcySFFmaGNwOWFveEtPaHNOZXIxcmNGTWQ0cjUtTm10aElQRUYwMms4OXBlcmNDYm02TTV5SWJvQVNYLVJDU3BqampIUElJTGRaMlHSAWZBVV95cUxNd0tBUklob1o2dnpRTEVRS0tKdW5tTWJWTGdMT1ZuWE9MZWtuelQzSHpxTjJVU3F3Qkswd1BhQjc2TWYyMXdkejRaZlNmSU5LX0FIUEphdXVsNEQ0UTl2RUpDUlpBcUE?oc=5"
+        },
+        {
+          "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xQTJQZlZDeGRnYnFHcGNmWUdGRklUQ0NEVE5YQndjYjFTQ1N2MERveDFaOXlKZHktNVhqVDZjenpTLUR5TlZVaW15WG1jSmd2NllvTDVpVThLV1HSAWBBVV95cUxQUGtvRk96QmY4LXlFQVBsdllkNWJTSkxIWktkUlBmZ2FQczRRTmJ4bUdyVFZpcVEwdlU2WDdkVzVZLXBxM0x0XzZKWGVEMEkzQlhDb2JCTmpmWldDQlhVelE?oc=5"
+        },
+        {
+          "title": "진도 유출 벙커C유 제주 북동부 해안 확산···기상 악화에 방제 차질 우려",
+          "source": "경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RdU9wWFlwT0F4WEd6TlMzc1ZYaG8zRTkybXFBRlRoTk55TWp5RWdHa3ZERDhxT19BX2tES1o0ejRpVGlIcFotVGRMQUw5SWZrY2xCSHpQdjhWZw?oc=5"
+        }
+      ],
+      "summary_source": "연합뉴스"
     },
     {
-      "title": "'둠스데이'·'듄 3'에 도전하는 '실조찬'…연초 극장가 격돌",
-      "link": "https://www.yna.co.kr/view/AKR20261231080700005",
-      "summary": "(서울=연합뉴스) 박원희 기자 = 새해 초 극장가에서 외화 대작 '어벤져스: 둠스데이'(이하 '둠스데이')와 '듄: 파트 3'('듄 3'), 한...",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005550001300_P2.jpg",
-      "date": "2026-12-31T12:24:36+09:00",
-      "source": "연합뉴스"
+      "title": "가수 비, 미얀마 군부 미화 논란에 해명…“정치적 목적 없는 문화 행사”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiZTBwMTR3enlaZzR3eWNVQjdXS2d2YUNybllpLW53NHF1MDl1TW5scTNTdURSaEhCV01jWDBlandfUGdib3l3M2tZb1pXTzMtSzNYZG8wVFVMSUU?oc=5",
+      "summary": "가수 겸 배우 비(Rain·44, 본명 정지훈)가 국내외 인권 관계자들의 출연 철회 요구에도 미얀마 새해맞이 공연 무대에 오른 가운데, 켈리 E. 큐리(Kelley E. Currie) 유엔 미얀마 인권 특별 보고관은 31일 “비를 사랑하고 그의 공연을 보기 위해 힘들게 번 소중한 돈을 쓰는 미얀마 팬들은 자국 내 무력 분쟁, 약탈적인 정권으로 인해 고통을 받고 있다”며 “비는 바로 그…",
+      "image": "https://www.chosun.com/resizer/v2/YZEIVW6DIBEDPK6NDL46EOJUWQ.JPG?auth=7cb38f006a36a83bfdb7ad9956c066c9b2f604e263ebc0a17bc6af8a697bed6b&smart=true&width=1849&height=1040",
+      "date": "2027-01-01T03:14:44+00:00",
+      "source": "경기일보",
+      "related": [
+        {
+          "title": "가수 비, ‘군부 미화’ 공연 출연 강행… 유엔 보고관 “피 묻은 돈 받았다”",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkcwbDNzX1haM3RwVFZDcjZFYWNWTm80TXpJRkhjc3hfcGMyQ3hReHYxWmZkVG9kTmFPNS1OYzVzay1FWVRlYm5ZbXA2b213dkJPODByRGFzcjd4T2VvOTNSN0R5ZTU1Ukw5OUNyay1wd0RUamlXSGdSYktXRXpReEtkeDU?oc=5"
+        },
+        {
+          "title": "“비 미얀마 공연 취소하라”…논란 속 새해맞이 공연 진행",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZXktRm9vUEplWXM2VUs1NzBzNzllSWl0MVIxODBCOTM0c3ZSSC03QngtQXd2Zm1PRWZuQmlsUEtpZURucVV4S29DR2dYcWhVTmdwckJfOWRPZEk?oc=5"
+        },
+        {
+          "title": "가수 비 ‘미얀마 공연’ 강행···“피 묻은 돈, 미얀마 시민들에 기부하라”",
+          "source": "주간경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HRHp2elVKeUFIRk1vWnREVXpUQ3kzbmZjbXhvTHVrb2pBZ2oxVmpRU1FwT09iRHRnUjZVakY3bjJnSzF0WlpYUXB1MXFya3EzM2JibEhFbWRfZGUydFE?oc=5"
+        }
+      ],
+      "summary_source": "조선일보"
     },
     {
-      "title": "싱글맘 홍진경, '좋은 일 있어?' 딸 예감에 뜨끔…\"내 연애 몰랐으면\"",
-      "link": "https://www.chosun.com/entertainments/enter_general/2026/12/31/GI3GCNTGGFTDQZRTGJRDIYRSME/",
-      "summary": "[스포츠조선 김영록 기자] 방송인 홍진경이 딸과 가까워진 비결로 '연애상담'을 꼽으면서도, 자신의 연애 사실은 알리고 싶지 않은 속내를 전했다. 홍진경은 30일 유튜브 비보TV '비밀보장 600회 특집'에 출연, 송은이-김숙과 함께 구독자들의 고민 상담을 접했다. 홍진경은 \"난 정선희, 최화정 언니한테 고민 상담을 많이 한다\"고 밝혔다. 21개월 아들을 둔",
-      "image": "https://www.chosun.com/resizer/v2/GNSGINBQGM4WEMBYGZSTSMDDHE.jpg?auth=8ac83897b58d6a470ae6496ef455560f0a0f9583c7432a3061946e703968743a&smart=true&width=700&height=394",
-      "date": "2026-12-31T03:03:25+00:00",
-      "source": "조선일보"
+      "title": "\"더 많은 추억 만들자\"…'완전체' 방탄소년단의 '새해 인사'",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtTGdUaXk1U0xGcFNtT0N0YVB4RWxBQTJzclMyWGFNQnJGMHJoRWVYbm9WbDVyamROZ2x4YlJyUWdnR2tjOUdIeDR5V2FnQQ?oc=5",
+      "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)이 새해를 맞아 팬들에게 감사 인사를 전하고 올해 활동에 대한 기대감을 드러냈다.",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101031800005_01_i_P2.jpg",
+      "date": "2026-12-31T23:27:55+00:00",
+      "source": "전자신문",
+      "related": [
+        {
+          "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYVmN0YjZFa2s4VWZPTFVNVU13S2lVeUZFRUxlTWxVdmxFd0xweXFMRTNOR3JBdnpxcGFGOTdpZ292ZHVkQVAwVHpMV3dWOWp6RFdMQ1d5QnRXUjjSAWBBVV95cUxNS0EwSFd4MENNMUpubl9pOHozbU5LaG9ETVZxMnRyMlFHWEFwczk0YWI2eWZneDFjcmNkYm5OMG5KbXdnWmVrbS1qaGVQY3pyNlZDd2t5YlpwYkdUQ1JXQmE?oc=5"
+        },
+        {
+          "title": "BTS, 2월 호주서 월드투어 재개…\"아미와 더 많은 추억\"",
+          "source": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yRW5WdkpGUXB3VmluZWRMTEllbFNacnNYVUpjU0hxUWVBR25OQVY5QmhpNmNmWHRGRmNnVWxyV1RWMTRNNDI4cHRGOXVPUnllemJXdHNXSVB6Zw?oc=5"
+        },
+        {
+          "title": "BTS \"다시 함께해 행복…더 많은 추억 만들자\" 2027년 새해 인사",
+          "source": "아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NSWhmUzhsc2RmR2pxNUprMG9fT2xPN040TnhLdTJaOWVicVIxdDA2aVo3VGxzZm50bHFOanF1TFlWSFlvUTRpcGNtX0h4TFM5UzVPbTdPbUtmNVU4NTgzNQ?oc=5"
+        }
+      ],
+      "summary_source": "연합뉴스"
     },
     {
-      "title": "1월엔 과자·음료, 3월엔 햄·치즈…새해부터 먹거리 줄줄이 인상",
-      "link": "https://www.donga.com/news/Economy/article/all/20261231/135296974/1",
-      "summary": "식품업계들이 신년부터 과자와 아이스크림, 음료 등 먹거리 가격을 인상한다.31일 롯데웰푸드는 내년 1월 18일부터 제과류 가격을 평균 8.9% 올린다고 밝혔다. 고깔콘과 마가렛트는 각각 1700원에서 1800원, 6800원에서 7200원으로 약 5.9% 올린다. 미니샌드 땅콩크림도 2300원에서 2500원으로 8.7% 인상한다. 자일리톨 역시 6000원에서 6300원으로 5.3%…",
-      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135297357.1.jpg",
-      "date": "2026-12-31T12:09:00+09:00",
-      "source": "동아일보"
+      "title": "'KBO MVP' 김도영부터 배준호·황유민까지…2027년 빛낼 양띠 스타는",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WcG1Vclo0NERJcmNaUDF6VElROVV5TTRXZ2NkYXJhcERJMDd4SzlmbHNJSHUwcTJqb1hLTVdjaE9lNkNXQVctb2RnMmZJZXRnODNUcWZqUQ?oc=5",
+      "summary": "슈퍼스타가 어떤 이정표를 세울까?",
+      "image": "https://www.chosun.com/resizer/v2/HAYGMYTBMI3TIOBVMFSTQMLEGU.jpg?auth=b9e21bde81f029deea0908ce2affeaa55f2590c22861011700d182921d47fe63&smart=true&width=700&height=888",
+      "date": "2026-12-31T21:00:00+00:00",
+      "source": "뉴스1",
+      "related": [
+        {
+          "title": "2003년 양띠 황금세대… “붉은 양의 해, 우리가 간다”",
+          "source": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80M0c0N0pLZnI5cThSWnNsTU4yUndleEd1eFRlNW5NbUcza0g5NDNKdVN3ZzBZQUVUWTFzTlBuZklmY3FqdXFZT215UE91VU5zMGdSZ09ZMXBVUmRQYUxLYjZEaEh0OHNpWjh3OFUyTXhraWFE0gFmQVVfeXFMT0VYR1YzYnZrTUEzNU11MWdFbkJaUFU1cnlUVTNaR0FkYVVzdTdmbHlUSXJfV3Zpb3JYbmQwTlB1QjRMaWZPbmtrWkJ0Z2tKR1VVWV9veVJfaFRYMzU2UUR3LTRPWVVR?oc=5"
+        },
+        {
+          "title": "유격수 홈런왕에 타격왕까지...언제나 상상 그대로, 새로운 도전 나서는 슈퍼스타 또 어떤 이정표를 세울까",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFFRbWlBX3JVbEZGVmdlUV9DaS14djc1bEEzeGR4WUpVallFWmVNOEw0UDU3a0lpdGgxWE5iVllsczQ3YjlxMkJERFVVbHFBSWVBQ0Z4V2NHZ1hIZVF3UjNwa1BCaDhkMC1OX190UE1kak50OVcwVXZZNXNqVjBzdHg1NA?oc=5"
+        },
+        {
+          "title": "올림픽·월드컵 없어도 빼곡한 2027 스포츠 달력…‘붉은양의 해’ 수놓을 스타들",
+          "source": "미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VVlJpZVJ2T1dzRm1ZZ0lzUHVmbWl6RXJGWW5uMzdmWHp5QkdEZkJ1XzZqaklaWWk4anlIZHlIbGFQQ3B5MUUxTDdTSjhfSUlKREQ3N0t4ZjVvSXc4ZVI4X0NB?oc=5"
+        }
+      ],
+      "summary_source": "조선일보"
     },
     {
-      "title": "새해부턴 ‘다발-계통 위축’ 등 77개 희귀질환도 산정특례 적용",
-      "link": "https://www.hani.co.kr/arti/society/health/1294494.html",
-      "summary": "",
-      "image": "https://flexible.img.hani.co.kr/flexible/normal/640/338/imgdb/original/2026/1231/20261231501331.webp",
-      "date": "",
-      "source": "한겨레"
+      "title": "'6경기 6골' 레인저스 김민수 향한 팀 동료·현지 매체 극찬…이달의 선수상 품을까",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55VlRYaEt0TWtMNTBZcElHemxxTEtGTmQ3VGw2aFd5SUFIMThUMW5sWDIwbWhhcUYtOUR2MFNJa19fWEJnNWpCOGpfa2tfcnlVRDNxVUgtWHRJWUN3?oc=5",
+      "summary": "스코틀랜드 프로축구 레인저스에서 신드롬을 일으키고 있는 신예 김민수의 활약에 동료도 엄지를 세웠다.레인저스 수비수 제임스 펜리스는 지난달 31일(현지 시간) 영국 매체 데일리메일을 통해 “지금은 누구도 김민수를 막을 수 없다”고 높이 평가했다.김민수는 2026~2027시즌 스코틀랜드 프리미어십 21라운드 던디와의 홈 경기에서 멀티골을 터트리며 레인저스의 3-0 완승에 앞장섰다.전반 15분…",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301890.1.jpg",
+      "date": "2027-01-01T00:43:00+00:00",
+      "source": "뉴스핌",
+      "related": [
+        {
+          "title": "김민수, 두 골 폭발…새해 첫 상대는 양현준의 셀틱",
+          "source": "경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TN0JGcThoY2FaOHBJdk5CQmhYTm1TYndyZWNnOWtpSWdJLUw2N1BLWjhNRFNOQUJaNWw3dHNjRUtxNmZBTnpVa01DX0RVa1ZvOHNJd1ZWNWtPd9IBX0FVX3lxTE1kdDQ2MThBMFdMRU9KU1FSc0tlNzRfSl9GVVBubG9JaTMtWEJJQ1I1VGtzTXNvR1lMVGN2WlI1QnZXRGhLWHN1NURsV3RfS21UU2hTR19pOTM5d2dWNzJz?oc=5"
+        },
+        {
+          "title": "레인저스 동료도 반한 ‘6경기 6골’ 김민수…“막을 수 없다”",
+          "source": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82YVppSEdZNDZNYXNNeVQ3LUxtQXJfMTFWcEo0OWRrbHJoWGZtc25ucC1vdnp6bWdJVFRPQWMxMXhtWWlEX0JELWlicW84Q3ZGOUZNZUlxUHFrNFhPb2pZdi1pRFlKMEZTWDliMU5MWktYbTI00gFmQVVfeXFMT3dWRkk0Z0hlSVN5eHFlUDNOQzhvcTBJNE03c2RJXy1Fd3RTYVRMUzBMd25tQ2xwR1ZIRWxiSll4TXV2SDNHLXh2NUN3SnRjR1dpZm9jbGdxVElXR2tkek5lNFY2cU13?oc=5"
+        },
+        {
+          "title": "첫 우승 트로피에 이어 첫 멀티 골까지…잠재력 폭발하는 김민수",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56YlhPZW41RVNJczdGbkJLZDkxN2o3MENMdDhrY0w0cUtFSWNWdTNacWowT3JHbmRiS1NxYjIwbE5QTzRoUFdMZXYtREZNdW8tWG5YVml6NGZuZ1nSAWBBVV95cUxOSDkwSVBBelRKc0g4NGtWSENCWElNMlllSjlJWllOWl9SUXA1T0JtNFlCeTdNbnJvUUJkdWNubXhVYWZPRUNEQTlrVk42Z0pjV3FpbU5PU2d1Z0JWT0g5Y1Y?oc=5"
+        }
+      ],
+      "summary_source": "동아일보"
     },
     {
-      "title": "폭설에 한파…새해 해맞이 안전주의보 “한라산 야간산행 전면 통제”",
-      "link": "https://www.khan.co.kr/article/202612311201011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "summary": "지리산 천왕봉 일출. 국립공원공단 제공새해 첫날 대설과 강풍, 한파가 예상되면서 전국 국립공원 해맞이 명소의 안전관리가 강화된다. 한라산은 기상 악화로 인해 해맞이 야간산행이 전면 취소됐다.국립공원공단(공단)은 새해 첫날 일출을 보려는 탐방객이 이른 새벽부터 몰릴 것으로 예상하고 주요 해맞이 명소를 중심으로 안전관리 대책을 추진한다고 31일 밝혔다.공단은 ···",
-      "image": "https://img.khan.co.kr/news/2026/12/31/news-p.v1.20261231.bc149cd68ace49aca9dc81bf8e1c4edb_P1.jpg",
-      "date": "2026-12-31T12:01:01+09:00",
-      "source": "경향신문"
+      "title": "집 안에 숨진 여성과 함께…연인 살해 30대 긴급 체포",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919386&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "동거하던 여자친구를 흉기로 찔러 살해한 30대 남성이 경찰에 붙잡혔습니다.경기 일산동부경찰서는 살인 혐의로 30대 남성 A씨를 붙잡아 조사하고 …",
+      "image": "https://img.sbs.co.kr/newimg/news/20191218/201384924.jpg",
+      "date": "2027-01-01T11:39:00+09:00",
+      "source": "SBS 뉴스"
     },
     {
-      "title": "中, '반간첩법' 시행규칙 강화…'해외 中기업 권익 침해'도 처벌",
-      "link": "https://www.yna.co.kr/view/AKR20261231083300083",
-      "summary": "(베이징=연합뉴스) 정성조 특파원 = 중국이 '반간첩법'(反間諜法)의 처벌 범위를 확대한 새로운 시행 규정을 제정했다.",
-      "image": "https://img.yna.co.kr/photo/cms/2023/06/27/41/PCM20230627000041990_P2.jpg",
-      "date": "2026-12-31T12:24:19+09:00",
-      "source": "연합뉴스"
+      "title": "초보인데 \"5개월간 3000만 원\"…급여 공개 눈길",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918988&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "오늘 첫 소식은 초보인데 월 747만 원 벌었다는 이야긴데요.반도체 공장 건설 현장에서 일하는 한 근로자가 급여 내역을 공개해 눈길을 끌고 있습…",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255452.jpg",
+      "date": "2027-01-01T11:39:00+09:00",
+      "source": "SBS 뉴스"
     },
     {
-      "title": "'수찬아' 세 글자에 울컥한 차태현…\"연예인 아들, 원치않은 일 미안해\"",
-      "link": "https://www.chosun.com/entertainments/enter_general/2026/12/31/GNQTSNJYMYZTONDGGUZDANZZHE/",
-      "summary": "[스포츠조선 김영록 기자] 배우 겸 방송인 차태현이 오랫동안 언급을 아껴온 맏아들의 이름을 부르며 울컥했다. 차태현은 30일 열린 SBS 연예대상에서 '우리들의 발라드2(우발2)'로 최우수상 트로피를 품에 안았다. 차태현은 이날 오프닝 무대와 자신이 출연한 '우리들의발라드'를 언급하며 \"내년에 시즌3가 나오면 좋겠다\"는 소감도 덧붙였다. 차태현은 1995년",
-      "image": "https://www.chosun.com/resizer/v2/GQ2DKZBTMI2TMOLFGJSDSOBWGA.jpg?auth=6dcc5bb41baedabbd166bba1747f658329361905fe8c178775c4f578ddfaf5c7&smart=true&width=700&height=891",
-      "date": "2026-12-31T03:03:23+00:00",
-      "source": "조선일보"
+      "title": "\"비, 출연 취소해달라\" 요청에도…미얀마 공연 논란 해명",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919409&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 가수 비가수 비가 내전 중인 미얀마에서 새해맞이 공연에 출연한 것을 두고 논란이 일자 \"정치적 목적이 없는 민간 문화 행사…",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255505.jpg",
+      "date": "2027-01-01T11:39:00+09:00",
+      "source": "SBS 뉴스"
     },
     {
-      "title": "‘제야의 종’ 보러 간다면…오늘 오후 6시부터 보신각 일대 13시간 차량 통제",
-      "link": "https://www.donga.com/news/Society/article/all/20261231/135297157/1",
-      "summary": "경찰이 연말연시를 맞아 열리는 주요 행사에 경찰 1만2200명을 동원해 안전관리에 나선다. 31일 ‘제야의 종’ 타종 행사가 열리는 보신각 주변 도로는 차량 이동이 통제된다.31일 경찰청은 내년 1월 1일 타종·해넘이 및 해맞이 행사가 예정된 전국 315곳에 경찰 1만2200여 명을 배치한다고 밝혔다. 서울 종로구 보신각 타종행사에는 경찰관기동대·교통·경찰특공대 등 경찰 1300여명을…",
-      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135297174.1.jpg",
-      "date": "2026-12-31T12:00:00+09:00",
-      "source": "동아일보"
+      "title": "수영복 입어도 안 된다?…혼성 사우나 운영 중단 이유",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918997&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "요즘엔 젊은 층 사이에서 수영복을 입고 남녀가 함께 이용하는 사우나가 인기라고 하는데요.한 사우나가 혼성 운영을 중단하게 됐다고요?그렇습니다. …",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255475.jpg",
+      "date": "2027-01-01T11:39:00+09:00",
+      "source": "SBS 뉴스"
     },
     {
-      "title": "내년 수능부터 ‘사탐런’ 없다…평가원 모의평가도 6·8월 실시",
-      "link": "https://www.hani.co.kr/arti/society/schooling/1294493.html",
-      "summary": "",
-      "image": "https://flexible.img.hani.co.kr/flexible/normal/800/501/imgdb/original/2026/1231/20261231501329.webp",
-      "date": "",
-      "source": "한겨레"
+      "title": "\"3, 2, 1!\" 한파 속 환호…'정미년' 새해 첫 아기 탄생",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919167&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "2027년 새해가 밝고 있습니다.해가 바뀌는 그 순간의 뜻깊은 장면들을 노동규 기자가 전해드립니다. 0시를 기해 2027년 새 하늘을 불꽃이 물…",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255469.jpg",
+      "date": "2027-01-01T09:15:00+09:00",
+      "source": "SBS 뉴스"
     },
     {
-      "title": "인권위 “기업 손실 작아도 인권 피해 크면 공시해야”…자본시장법에 ‘인권·노동 명시’ 의견",
-      "link": "https://www.khan.co.kr/article/202612311201001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "summary": "서울 중구 국가인권위원회. 성동훈 기자국가인권위원회가 기업활동으로 발생하는 인권침해 위험과 피해구제 결과 등을 기업이 의무적으로 공시하도록 법률에 명시해야 한다는 의견을 국회에 냈다. 기업의 재무에 미치는 영향이 작더라도 노동자 등이 겪는 인권 피해가 심각하다면 관련 정보를 공개하도록 해야 한다는 취지다.인권위는 국회의장에게 인권·노동을 포함한 환경·사회····",
-      "image": "https://img.khan.co.kr/news/2026/12/31/news-p.v1.20251126.b86dbb73df724c718b3b649f9351c8e3_P1.jpeg",
-      "date": "2026-12-31T12:01:00+09:00",
-      "source": "경향신문"
+      "title": "삼척서 일가족 3명 일산화탄소 중독 의심…모두 중상",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919206&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "새해를 앞두고 한자리에 모여 고기를 구워 먹은 일가족이 일산화탄소 중독 의심 증세를 보여 병원으로 옮겨졌습니다.강원소방본부에 따르면 오늘 새벽 …",
+      "image": "https://img.sbs.co.kr/newimg/news/20261217/202250964.jpg",
+      "date": "2027-01-01T11:40:00+09:00",
+      "source": "SBS 뉴스"
     },
     {
-      "title": "[신년사] 이용철 법무장관 \"새로운 형사사법체계에 믿음 드려야\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231083200004",
-      "summary": "(서울=연합뉴스) 황재하 기자 = 이용철 법무부 장관은 31일 신년사에서 \"국민주권정부 출범 3년차를 맞이하는 2027년, 이제는 국민이 체감할...",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120905080001300_P2.jpg",
-      "date": "2026-12-31T12:22:29+09:00",
-      "source": "연합뉴스"
+      "title": "컴컴한 바다에 '풍덩'…\"문 안 열린다\" 극적 탈출 비결",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918996&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "바다에 빠진 차량에 갇힌 운전자가 극적으로 탈출했는데요.어떻게 빠져나온 건가요?네, 119 구조대원과 통화를 한 덕분에 빠져나올 수 있었습니다.…",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255474.jpg",
+      "date": "2027-01-01T11:39:00+09:00",
+      "source": "SBS 뉴스"
     },
     {
-      "title": "[단독] 민음사 인기에 짝퉁 세계문학전집? “법적 대응 검토”",
-      "link": "https://www.chosun.com/culture-life/book/2026/12/31/4MUTOPB465DVHMHUR7KRGHPCVQ/",
-      "summary": "민음사의 세계문학전집(세문전)이 꾸준한 인기를 끄는 가운데, 이와 유사한 형태의 세계문학 시리즈가 나와 논란이 일고 있다. 민음사 측은 법적 대응을 검토 중이라고 31일 밝혔다.",
-      "image": "https://www.chosun.com/resizer/v2/4TQEZJMIPJCRFBKGIMG3AJ5R3Q.png?auth=ae3a99137ab5b2a4efad8d780fb88d28852d2f7807a87e93fde97c21adbefad2&smart=true&width=1536&height=1024",
-      "date": "2026-12-31T03:01:34+00:00",
-      "source": "조선일보"
+      "title": "33초 종이컵에 '졸졸'…한파에 수도 동파 막으려면",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918991&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "새해 첫날부터 한파가 매섭습니다.특히 수도계량기가 동파되지 않게 주의하셔야겠습니다.수도계량기 동파를 예방하려면 우선 계량기함으로 찬 공기가 들어…",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255455.jpg",
+      "date": "2027-01-01T09:51:00+09:00",
+      "source": "SBS 뉴스"
     },
     {
-      "title": "피까지 뽑았던 ‘DNA 목걸이’…스타를 키우고 운명까지 바꾼 K팝 팬덤의 역사",
-      "link": "https://www.donga.com/news/Culture/article/all/20261231/135297038/2",
-      "summary": "아리랑TV 이 마지막 회를 통해 스타와 함께 성장하며 K팝을 세계 무대로 이끈 ‘팬덤의 힘’을 집중 조명한다.오는 2027년 1월 2일 선공개되는 10회에서는 좋아하는 가수의 사진으로 책받침을 꾸미고 풍선을 흔들던 시절부터, 이제는 소속사 마케팅팀 못지않은 홍보력으로 묻힐 뻔한 노래까지 되살려내는 현대 팬덤 문화의 진화 과정을 돌아본다.핑클 이진과의 숙소 인연부터 파격의 ‘DNA…",
-      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135297049.3.jpeg",
-      "date": "2026-12-31T11:51:31+09:00",
-      "source": "동아일보"
+      "title": "'영차, 영차!' 몰려와 트럭 들어올렸다…구조 후 유유히",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918998&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "새해 첫날 마지막은 훈훈한 소식이네요.네, 운전자 구하고 트럭까지 번쩍, 저는 시민 헐크들이라고 말하고 싶은 소식인데요.그제 오후 전북 익산IC…",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255477.jpg",
+      "date": "2027-01-01T11:40:00+09:00",
+      "source": "SBS 뉴스"
     },
     {
-      "title": "구글 이어 앤트로픽에도 해킹 시도…AI 기술 탈취 ‘비상’",
-      "link": "https://www.hani.co.kr/arti/economy/it/1294492.html",
-      "summary": "",
-      "image": "https://flexible.img.hani.co.kr/flexible/normal/800/534/imgdb/original/2026/1231/20261231501318.webp",
-      "date": "",
-      "source": "한겨레"
+      "title": "파출소서 \"여친 목걸이 찾으러\"…경찰도 속인 20대",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918989&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "며칠 전 명품 목걸이를 잃어버린 여성이 파출소에서 보관하고 있다는 이야기를 듣고 찾으러 갔는데, 모르는 남성이 이미 가져가 버렸더라는 황당한 뉴…",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255453.jpg",
+      "date": "2027-01-01T11:39:00+09:00",
+      "source": "SBS 뉴스"
+    },
+    {
+      "title": "세계 부자 1위 머스크·2위 베이조스…이재용 95위",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919135&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 이재용 삼성전자 회장과 일론 머스크 테슬라 최고경영자가 지난 2023년 5월 미국 실리콘밸리의 삼성전자 북미 반도체연구소에서 만나…",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255433.jpg",
+      "date": "2027-01-01T06:14:00+09:00",
+      "source": "SBS 뉴스"
+    },
+    {
+      "title": "\"밥 먹고 배탈\" 돈 뜯고…거절하면 \"문 닫게 해줄까\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918995&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "음식에서 이물질이 나왔다며 식당을 돌며 상습적으로 돈을 뜯어낸 남성이 결국 구속됐는데요.더 나쁜 게 영세 자영업자들만 노렸다고요?네, 만약에 본…",
+      "image": "https://img.sbs.co.kr/newimg/news/20270101/202255472.jpg",
+      "date": "2027-01-01T09:15:00+09:00",
+      "source": "SBS 뉴스"
     }
   ],
   "international": [
     {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "date": "2026-12-30T21:03:27+00:00",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "date": "2027-01-01T01:43:18+00:00",
       "source": "BBC"
     },
     {
-      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-      "summary": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
-      "date": "2026-12-30T13:33:52+00:00",
+      "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+      "summary": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
+      "date": "2026-12-31T15:44:07+00:00",
+      "source": "New York Times"
+    },
+    {
+      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty…",
+      "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e",
+      "date": "2026-12-31T06:00:44+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-14T215053Z_1018645171_RC2L4KA3QO75_RTRMADP_3_NORTHKOREA-MISSILES-1797849416.jpg?resize=1920%2C1440",
+      "date": "2027-01-01T02:47:11+00:00",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "date": "2026-12-31T23:49:15+00:00",
+      "source": "BBC"
+    },
+    {
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "summary": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
+      "date": "2026-12-31T20:51:03+00:00",
+      "source": "New York Times"
+    },
+    {
+      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support…",
+      "image": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=ddec56efea9053165e814176b1e55e29",
+      "date": "2026-12-31T05:00:42+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "summary": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798771535.jpg?resize=1920%2C1080&quality=80",
+      "date": "2027-01-01T02:45:44+00:00",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+      "date": "2026-12-31T21:09:02+00:00",
+      "source": "BBC"
+    },
+    {
+      "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+      "summary": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg",
+      "date": "2026-12-31T15:57:43+00:00",
       "source": "New York Times"
     },
     {
@@ -180,27 +369,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Israeli president condemns racist attacks against Arab minority",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-      "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798686335.jpg?resize=1200%2C675",
-      "date": "2026-12-31T03:05:58+00:00",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b36f88d19e0f-1798764685.jpg?resize=1920%2C1440",
+      "date": "2027-01-01T02:18:25+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
-      "date": "2026-12-30T16:12:12+00:00",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+      "date": "2026-12-31T21:46:27+00:00",
       "source": "BBC"
     },
     {
-      "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
-      "summary": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/int-portugal-drugs-promo/int-portugal-drugs-hzlb-mediumSquareAt3X.jpg",
-      "date": "2026-12-30T12:55:52+00:00",
+      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+      "summary": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
+      "date": "2026-12-31T18:14:49+00:00",
       "source": "New York Times"
     },
     {
@@ -212,27 +401,27 @@ window.NEWS = {
       "source": "The Guardian"
     },
     {
-      "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-      "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-      "summary": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3410f1-1798574321.jpg?resize=1920%2C1440",
-      "date": "2026-12-31T03:03:33+00:00",
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26349842324456-1798766216.jpg?resize=1920%2C1440",
+      "date": "2027-01-01T01:41:26+00:00",
       "source": "Al Jazeera"
     },
     {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-      "date": "2026-12-30T18:49:24+00:00",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "date": "2027-01-01T02:52:11+00:00",
       "source": "BBC"
     },
     {
-      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-      "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
-      "date": "2026-12-30T21:07:10+00:00",
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+      "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+      "date": "2026-12-31T15:08:32+00:00",
       "source": "New York Times"
     },
     {
@@ -241,70 +430,6 @@ window.NEWS = {
       "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the…",
       "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
       "date": "2026-12-27T16:48:23+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-      "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-      "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26335326427116-1798683446.jpg?resize=1920%2C1440",
-      "date": "2026-12-31T02:33:12+00:00",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-      "date": "2026-12-31T01:52:39+00:00",
-      "source": "BBC"
-    },
-    {
-      "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-      "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-      "summary": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-uae-flydubai-hlmf/30int-uae-flydubai-hlmf-mediumSquareAt3X.jpg",
-      "date": "2026-12-30T20:05:08+00:00",
-      "source": "New York Times"
-    },
-    {
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states…",
-      "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
-      "date": "2026-12-27T11:27:19+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-      "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-      "summary": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35adaf-1798679983.jpg?resize=1920%2C1440",
-      "date": "2026-12-31T02:27:02+00:00",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
-      "date": "2026-12-30T16:27:31+00:00",
-      "source": "BBC"
-    },
-    {
-      "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-      "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-      "summary": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
-      "image": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
-      "date": "2026-12-30T22:31:23+00:00",
-      "source": "New York Times"
-    },
-    {
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the…",
-      "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81",
-      "date": "2026-12-26T07:15:27+00:00",
       "source": "The Guardian"
     }
   ]
